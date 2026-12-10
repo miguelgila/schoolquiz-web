@@ -1,0 +1,320 @@
+[
+  {
+    "id": "scambio-01",
+    "type": "write",
+    "q": "Gli storici chiamano il grande mescolamento fra i due mondi «scambio ___». Scrivi la parola che manca.",
+    "answers": [
+      "colombiano"
+    ],
+    "why": "Gli storici lo chiamano scambio colombiano.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-02",
+    "type": "mc",
+    "q": "Dopo quale anno i due mondi cominciano a mescolarsi?",
+    "options": [
+      "Dopo il 1492",
+      "Dopo il 1519",
+      "Dopo il 1550"
+    ],
+    "answer": 0,
+    "why": "Dopo il 1492 due mondi separati si mescolano.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-03",
+    "type": "write",
+    "q": "Per quanti anni l'America e l'Europa si erano evolute separate? Scrivi il numero in cifre.",
+    "answers": [
+      "12000",
+      "12 000",
+      "dodicimila"
+    ],
+    "why": "I due mondi si erano evoluti separati per dodicimila anni.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-04",
+    "type": "tf",
+    "q": "Secondo la scheda, lo scambio colombiano è il fatto più importante di tutta questa storia.",
+    "answer": true,
+    "why": "Gli storici lo considerano il fatto più importante di tutta questa storia.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-05",
+    "type": "mc",
+    "q": "Quale di questi prodotti arrivò dall'America all'Europa?",
+    "options": [
+      "Il grano",
+      "La patata",
+      "La vite",
+      "L'olivo"
+    ],
+    "answer": 1,
+    "why": "La patata viene dall'America; grano, vite e olivo fecero il viaggio inverso.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-06",
+    "type": "mc",
+    "q": "Quale di questi prodotti era sconosciuto in Europa prima dello scambio colombiano?",
+    "options": [
+      "Il riso",
+      "Il caffè",
+      "Il pomodoro",
+      "La canna da zucchero"
+    ],
+    "answer": 2,
+    "why": "Il pomodoro arrivò dall'America; riso, caffè e canna da zucchero andarono dall'Europa all'America.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-07",
+    "type": "mc",
+    "q": "Quale di queste piante portarono gli europei in America?",
+    "options": [
+      "Il tabacco",
+      "La canna da zucchero",
+      "Il girasole",
+      "La vaniglia"
+    ],
+    "answer": 1,
+    "why": "La canna da zucchero andò dall'Europa all'America; tabacco, girasole e vaniglia arrivarono dall'America.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-08",
+    "type": "mc",
+    "q": "Quale di questi prodotti viaggiò dall'Europa all'America?",
+    "options": [
+      "Il riso",
+      "Il peperoncino",
+      "I fagioli",
+      "Il cacao"
+    ],
+    "answer": 0,
+    "why": "Il riso arrivò in America dall'Europa; peperoncino, fagioli e cacao vengono dall'America.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-09",
+    "type": "mc",
+    "q": "Quale di queste piante arrivò in Europa dall'America?",
+    "options": [
+      "L'olivo",
+      "La vite",
+      "Il grano",
+      "Il girasole"
+    ],
+    "answer": 3,
+    "why": "Il girasole viene dall'America; olivo, vite e grano furono portati dagli europei.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-10",
+    "type": "write",
+    "q": "Nella tabella dello scambio colombiano c'è un solo animale che arriva dall'America all'Europa. Scrivi il suo nome.",
+    "answers": [
+      "tacchino",
+      "il tacchino"
+    ],
+    "why": "Il tacchino è l'unico animale della colonna «Dall'America all'Europa».",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-11",
+    "type": "mc",
+    "q": "Quale di questi arrivò in America portato dagli europei?",
+    "options": [
+      "Il tacchino",
+      "Il maiale",
+      "Il mais",
+      "Il cacao"
+    ],
+    "answer": 1,
+    "why": "Il maiale fu portato in America dagli europei, come il cavallo, il bue, la pecora e la gallina.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-12",
+    "type": "tf",
+    "q": "Il cavallo arrivò in America portato dagli europei.",
+    "answer": true,
+    "why": "Nella tabella il cavallo è fra gli animali che vanno dall'Europa all'America.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-13",
+    "type": "tf",
+    "q": "Secondo la tabella, il caffè arrivò in Europa dall'America.",
+    "answer": false,
+    "why": "È il contrario: il caffè fu portato dall'Europa all'America.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-14",
+    "type": "tf",
+    "q": "Il cacao e la vaniglia arrivarono in Europa dall'America.",
+    "answer": true,
+    "why": "Cacao e vaniglia sono nella colonna «Dall'America all'Europa».",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-15",
+    "type": "write",
+    "q": "Oro e argento arrivano in Europa soprattutto dalle miniere di quale città? Scrivi il nome della città.",
+    "answers": [
+      "Potosí"
+    ],
+    "why": "Oro e argento arrivano soprattutto dalle miniere di Potosí.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-16",
+    "type": "mc",
+    "q": "Che cosa arrivò in America dall'Europa, oltre a piante e animali?",
+    "options": [
+      "Oro e argento",
+      "Malattie come il vaiolo e il morbillo",
+      "Coca e curaro"
+    ],
+    "answer": 1,
+    "why": "Dall'Europa arrivarono anche vaiolo, morbillo, tifo, influenza e peste.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-17",
+    "type": "write",
+    "q": "Insieme al mais, quale prodotto americano permise all'Europa di nutrire molte più persone? Scrivi il nome.",
+    "answers": [
+      "patata",
+      "la patata",
+      "patate",
+      "le patate"
+    ],
+    "why": "Patata e mais permisero di nutrire molte più persone e la popolazione europea crebbe.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-18",
+    "type": "order",
+    "q": "Metti in ordine dalla causa alla conseguenza.",
+    "items": [
+      "Patata e mais arrivano in Europa",
+      "L'Europa può nutrire molte più persone",
+      "La popolazione europea cresce"
+    ],
+    "why": "I nuovi prodotti danno più cibo, e con più cibo la popolazione europea cresce.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-19",
+    "type": "tf",
+    "q": "Lo scambio colombiano fu simmetrico: entrambi i mondi ne ebbero gli stessi vantaggi.",
+    "answer": false,
+    "why": "Il traffico non fu simmetrico: le malattie europee uccisero in un secolo una quota enorme degli indigeni.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-20",
+    "type": "match",
+    "q": "Abbina ogni causa alla sua conseguenza.",
+    "pairs": [
+      [
+        "Patata e mais arrivano in Europa",
+        "La popolazione europea cresce"
+      ],
+      [
+        "Le malattie europee arrivano in America",
+        "Muore una quota enorme degli indigeni"
+      ],
+      [
+        "Il baricentro economico si sposta all'Atlantico",
+        "Venezia e Genova contano meno"
+      ]
+    ],
+    "why": "Più cibo fa crescere l'Europa, le malattie decimano gli indigeni e lo spostamento verso l'Atlantico indebolisce Venezia e Genova.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-21",
+    "type": "mc",
+    "q": "Dove si sposta il baricentro economico dell'Europa?",
+    "options": [
+      "Dal Mediterraneo all'Atlantico",
+      "Dall'Atlantico al Mediterraneo",
+      "Dal Mediterraneo al Reno"
+    ],
+    "answer": 0,
+    "why": "Con le nuove rotte il centro dell'economia europea passa dal Mediterraneo all'Atlantico.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-22",
+    "type": "mc",
+    "q": "Quale di queste città conta di meno dopo lo spostamento del baricentro economico?",
+    "options": [
+      "Siviglia",
+      "Genova",
+      "Lisbona",
+      "Anversa"
+    ],
+    "answer": 1,
+    "why": "Genova e Venezia, sul Mediterraneo, contano meno; Siviglia, Lisbona e Anversa contano di più.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-23",
+    "type": "mc",
+    "q": "Quale di queste città conta di più dopo lo spostamento del baricentro economico?",
+    "options": [
+      "Venezia",
+      "Genova",
+      "Londra"
+    ],
+    "answer": 2,
+    "why": "Londra, insieme a Siviglia, Lisbona, Anversa e Amsterdam, guadagna importanza.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-24",
+    "type": "write",
+    "q": "Oltre a Genova, quale altra città italiana conta meno dopo lo spostamento verso l'Atlantico? Scrivi il nome della città.",
+    "answers": [
+      "Venezia"
+    ],
+    "why": "Venezia e Genova perdono importanza quando il commercio si sposta sull'Atlantico.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-25",
+    "type": "tf",
+    "q": "Amsterdam e Anversa contano di più dopo lo spostamento del baricentro economico.",
+    "answer": true,
+    "why": "Siviglia, Lisbona, Anversa, Amsterdam e Londra contano di più.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-26",
+    "type": "mc",
+    "q": "Che cosa mostra il dipinto dell'America coloniale spagnola con il cesto di frutta?",
+    "options": [
+      "Una famiglia con i prodotti del Nuovo Mondo",
+      "Una nave carica di argento",
+      "Il lavoro in una miniera"
+    ],
+    "answer": 0,
+    "why": "Il dipinto mostra una famiglia con i prodotti del Nuovo Mondo.",
+    "src": "§2 · Lo scambio colombiano"
+  },
+  {
+    "id": "scambio-27",
+    "type": "tf",
+    "q": "Nel dipinto con il cesto di frutta, le persone ritratte hanno tutte la stessa origine.",
+    "answer": false,
+    "why": "Le persone hanno origini diverse: la società coloniale è mescolata.",
+    "src": "§2 · Lo scambio colombiano"
+  }
+]

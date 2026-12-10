@@ -1,0 +1,328 @@
+[
+  {
+    "id": "lutero-01",
+    "type": "tf",
+    "q": "Nel Cinquecento moltissime persone si chiedono: «Come faccio a sapere se sarò salvato?».",
+    "answer": true,
+    "why": "Questa domanda preoccupa moltissime persone del Cinquecento, ed è il punto di partenza per capire Lutero.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-02",
+    "type": "mc",
+    "q": "Che cosa, nel Cinquecento, fa pensare ogni giorno alla vita dopo la morte?",
+    "options": [
+      "La stampa, l'università e i concili",
+      "La peste, le guerre e le carestie",
+      "Le tesi sulle indulgenze"
+    ],
+    "answer": 1,
+    "why": "La peste, le guerre e le carestie fanno pensare ogni giorno alla morte e a ciò che viene dopo.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-03",
+    "type": "tf",
+    "q": "Per la paura della morte aumentano i pellegrinaggi, il culto delle reliquie e le messe per i defunti.",
+    "answer": true,
+    "why": "Nel Cinquecento crescono pellegrinaggi, culto delle reliquie, confraternite e messe per i defunti.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-04",
+    "type": "write",
+    "q": "Che tipo di monaco era Martin Lutero? Scrivi l'aggettivo.",
+    "answers": [
+      "agostiniano",
+      "monaco agostiniano"
+    ],
+    "why": "Lutero era un monaco agostiniano ed era entrato in convento con la domanda sulla salvezza.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-05",
+    "type": "mc",
+    "q": "In quale città Lutero insegna teologia?",
+    "options": [
+      "Basilea",
+      "Worms",
+      "Salamanca",
+      "Wittenberg"
+    ],
+    "answer": 3,
+    "why": "Lutero insegna teologia a Wittenberg.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-06",
+    "type": "mc",
+    "q": "Nelle parole di chi Lutero trova la risposta alla sua domanda sulla salvezza?",
+    "options": [
+      "Di san Paolo",
+      "Di Erasmo da Rotterdam",
+      "Di Francisco de Vitoria"
+    ],
+    "answer": 0,
+    "why": "Lutero trova la sua risposta nelle parole di san Paolo.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-07",
+    "type": "mc",
+    "q": "Secondo la risposta che Lutero trova, come si ottiene la salvezza?",
+    "options": [
+      "Con le proprie buone azioni",
+      "Con i pellegrinaggi e le reliquie",
+      "Come dono gratuito di Dio",
+      "Comprando le indulgenze"
+    ],
+    "answer": 2,
+    "why": "Per Lutero è Dio che giustifica gratuitamente: nessuno si salva con le proprie buone azioni, la salvezza è un dono.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-08",
+    "type": "tf",
+    "q": "Secondo Lutero la salvezza si può comprare.",
+    "answer": false,
+    "why": "Per Lutero la salvezza è un dono di Dio e non si può comprare.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-09",
+    "type": "match",
+    "q": "Abbina ogni principio di Lutero al suo significato.",
+    "pairs": [
+      [
+        "Sola fide",
+        "Ci si salva per la fede, non per le opere"
+      ],
+      [
+        "Sola gratia",
+        "La salvezza è dono gratuito di Dio"
+      ],
+      [
+        "Sola Scriptura",
+        "L'unica autorità è la Bibbia"
+      ],
+      [
+        "Sacerdozio universale",
+        "Ogni battezzato può parlare con Dio direttamente"
+      ]
+    ],
+    "why": "Sono i quattro principi di Lutero: fede, grazia, Scrittura e sacerdozio di tutti i battezzati.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-10",
+    "type": "write",
+    "q": "Quale principio di Lutero dice che ci si salva per la fede, non per le opere? Scrivi le due parole latine.",
+    "answers": [
+      "Sola fide"
+    ],
+    "why": "Sola fide significa «solo per la fede»: per Lutero ci si salva per la fede, non per le opere.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-11",
+    "type": "write",
+    "q": "Quanti dei sette sacramenti restano per Lutero? Scrivi il numero in cifre.",
+    "answers": [
+      "2",
+      "due"
+    ],
+    "why": "Per Lutero dei sette sacramenti ne restano due: il battesimo e l'eucaristia.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-12",
+    "type": "mc",
+    "q": "Perché Lutero tiene solo il battesimo e l'eucaristia?",
+    "options": [
+      "Lo decide la Dieta di Worms",
+      "Lo stabilisce la bolla Exsurge Domine",
+      "Nel Vangelo Cristo stesso istituisce solo questi due"
+    ],
+    "answer": 2,
+    "why": "Lutero tiene solo i sacramenti che, nel Vangelo, sono istituiti da Cristo stesso: battesimo ed eucaristia.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-13",
+    "type": "write",
+    "q": "In che anno Lutero pubblica le sue tesi sulle indulgenze? Scrivi l'anno in cifre.",
+    "answers": [
+      "1517"
+    ],
+    "why": "Lutero pubblica le sue tesi il 31 ottobre 1517.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-14",
+    "type": "write",
+    "q": "Quante tesi pubblica Lutero nel 1517? Scrivi il numero in cifre.",
+    "answers": [
+      "95",
+      "novantacinque"
+    ],
+    "why": "Il 31 ottobre 1517 Lutero pubblica 95 tesi.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-15",
+    "type": "mc",
+    "q": "Su quale argomento Lutero vuole aprire una discussione con le sue tesi?",
+    "options": [
+      "Sul valore delle indulgenze",
+      "Sul numero dei sacramenti",
+      "Sulla traduzione della Bibbia",
+      "Sul concilio di Basilea"
+    ],
+    "answer": 0,
+    "why": "Le 95 tesi servono a discutere il valore delle indulgenze.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-16",
+    "type": "mc",
+    "q": "In che lingua sono scritte le 95 tesi?",
+    "options": [
+      "In tedesco",
+      "In latino",
+      "In olandese"
+    ],
+    "answer": 1,
+    "why": "Le tesi sono in latino e si rivolgono agli specialisti.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-17",
+    "type": "mc",
+    "q": "Come fanno le 95 tesi a diffondersi in tutta la Germania in poche settimane?",
+    "options": [
+      "Vengono tradotte e stampate",
+      "Lutero le legge alla Dieta di Worms",
+      "Il papa le fa conoscere con una bolla"
+    ],
+    "answer": 0,
+    "why": "Le tesi vengono tradotte e stampate, e in poche settimane si diffondono in tutta la Germania.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-18",
+    "type": "mc",
+    "q": "Che cosa minaccia nel 1520 la bolla Exsurge Domine?",
+    "options": [
+      "Di scomunicare Lutero",
+      "Di mettere Lutero al bando",
+      "Di convocare Lutero a Worms"
+    ],
+    "answer": 0,
+    "why": "La bolla Exsurge Domine minaccia di scomunicare Lutero.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-19",
+    "type": "tf",
+    "q": "Lutero brucia in pubblico la bolla Exsurge Domine.",
+    "answer": true,
+    "why": "Lutero risponde alla minaccia bruciando la bolla in pubblico.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-20",
+    "type": "write",
+    "q": "Quale imperatore convoca Lutero alla Dieta di Worms? Scrivi il nome con il numero.",
+    "answers": [
+      "Carlo V",
+      "Carlo Quinto"
+    ],
+    "why": "Nell'aprile 1521 l'imperatore Carlo V convoca Lutero alla Dieta di Worms.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-21",
+    "type": "mc",
+    "q": "Che cosa chiede Carlo V a Lutero alla Dieta di Worms?",
+    "options": [
+      "Di tradurre il Nuovo Testamento",
+      "Di ritirare le sue affermazioni",
+      "Di bruciare la bolla del papa"
+    ],
+    "answer": 1,
+    "why": "Alla Dieta di Worms Carlo V chiede a Lutero di ritirare le sue affermazioni, ma Lutero rifiuta.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-22",
+    "type": "mc",
+    "q": "Dove si nasconde Lutero dopo essere stato messo al bando?",
+    "options": [
+      "A Worms",
+      "Alla Wartburg",
+      "A Wittenberg",
+      "A Basilea"
+    ],
+    "answer": 1,
+    "why": "Messo al bando dall'Impero, Lutero si nasconde alla Wartburg.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-23",
+    "type": "mc",
+    "q": "Che cosa traduce Lutero alla Wartburg?",
+    "options": [
+      "Il Nuovo Testamento in tedesco",
+      "Le 95 tesi in latino",
+      "L'Elogio della follia in tedesco"
+    ],
+    "answer": 0,
+    "why": "Alla Wartburg Lutero traduce il Nuovo Testamento in tedesco.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-24",
+    "type": "write",
+    "q": "In quante settimane Lutero traduce il Nuovo Testamento in tedesco? Scrivi il numero in cifre.",
+    "answers": [
+      "11",
+      "undici"
+    ],
+    "why": "Lutero traduce il Nuovo Testamento in tedesco in undici settimane.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-25",
+    "type": "order",
+    "q": "Metti in ordine questi fatti, dal primo all'ultimo.",
+    "items": [
+      "Lutero pubblica le 95 tesi",
+      "Lutero brucia la bolla Exsurge Domine",
+      "Lutero rifiuta di ritrattare a Worms",
+      "Lutero si nasconde alla Wartburg"
+    ],
+    "why": "Le tesi sono del 1517, la bolla bruciata del 1520, la Dieta di Worms dell'aprile 1521; dopo il bando Lutero si nasconde alla Wartburg.",
+    "src": "§3 · Il problema della salvezza"
+  },
+  {
+    "id": "lutero-26",
+    "type": "match",
+    "q": "Abbina ogni anno al suo fatto.",
+    "pairs": [
+      [
+        "1517",
+        "Le 95 tesi"
+      ],
+      [
+        "1520",
+        "La bolla Exsurge Domine"
+      ],
+      [
+        "1521",
+        "La Dieta di Worms"
+      ]
+    ],
+    "why": "1517: le 95 tesi; 1520: la bolla che minaccia la scomunica; 1521: la scomunica e la Dieta di Worms.",
+    "src": "§3 · Il problema della salvezza"
+  }
+]

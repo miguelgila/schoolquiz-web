@@ -1,0 +1,363 @@
+[
+  {
+    "id": "stampa-01",
+    "type": "mc",
+    "q": "Chi, verso il 1450, usò insieme caratteri mobili, torchio e inchiostro, dando vita alla stampa?",
+    "options": [
+      "Erasmo da Rotterdam",
+      "Johannes Gutenberg",
+      "Paracelso",
+      "Lucas Cranach il Vecchio"
+    ],
+    "answer": 1,
+    "why": "Verso il 1450 Johannes Gutenberg mise insieme caratteri mobili di metallo, torchio e inchiostro: così nacque la stampa.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-02",
+    "type": "mc",
+    "q": "Che mestiere faceva Johannes Gutenberg?",
+    "options": [
+      "Il medico",
+      "Il professore di teologia",
+      "Il monaco",
+      "L'orafo"
+    ],
+    "answer": 3,
+    "why": "Gutenberg era un orafo tedesco.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-03",
+    "type": "write",
+    "q": "Verso che anno nasce la stampa di Gutenberg? Scrivi l'anno in cifre.",
+    "answers": [
+      "1450"
+    ],
+    "why": "La stampa nasce verso il 1450, quando Gutenberg unisce caratteri mobili, torchio e inchiostro.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-04",
+    "type": "tf",
+    "q": "I caratteri mobili usati da Gutenberg erano di metallo.",
+    "answer": true,
+    "why": "Gutenberg usava caratteri mobili di metallo, con un inchiostro adatto al metallo.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-05",
+    "type": "write",
+    "q": "Nel 1500 in Europa ci sono già più di quante città con una tipografia? Scrivi il numero in cifre.",
+    "answers": [
+      "200",
+      "duecento"
+    ],
+    "why": "Nel 1500 più di duecento città europee hanno già una tipografia: la stampa si è diffusa in fretta.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-06",
+    "type": "write",
+    "q": "Qual è il centro della stampa in Svizzera? Scrivi il nome della città.",
+    "answers": [
+      "Basilea"
+    ],
+    "why": "In Svizzera il centro della stampa è Basilea, nota in tutta Europa per il commercio di libri.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-07",
+    "type": "tf",
+    "q": "Basilea è una città sul Reno.",
+    "answer": true,
+    "why": "Basilea sorge sul Reno ed era già un luogo importante prima dell'arrivo della stampa.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-08",
+    "type": "mc",
+    "q": "Già prima della stampa, per la produzione di che cosa era importante Basilea?",
+    "options": [
+      "Della carta",
+      "Dei caratteri di metallo",
+      "Dell'inchiostro",
+      "Dei torchi"
+    ],
+    "answer": 0,
+    "why": "Prima ancora della stampa, Basilea era un luogo importante per la produzione della carta.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-09",
+    "type": "mc",
+    "q": "Che cosa ospita Basilea negli anni 1431–1449?",
+    "options": [
+      "La Dieta di Worms",
+      "La nascita dell'università",
+      "Un concilio",
+      "La pubblicazione dell'Elogio della follia"
+    ],
+    "answer": 2,
+    "why": "Dal 1431 al 1449 Basilea ospita un concilio, una grande riunione del clero.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-10",
+    "type": "mc",
+    "q": "A che cosa serviva il concilio di Basilea?",
+    "options": [
+      "A fondare l'università",
+      "A scomunicare Lutero",
+      "A risolvere le divisioni nella Chiesa",
+      "A tradurre la Bibbia in tedesco"
+    ],
+    "answer": 2,
+    "why": "Il concilio era una grande riunione del clero, convocata per risolvere le divisioni nella Chiesa.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-11",
+    "type": "mc",
+    "q": "In che anno nasce l'università di Basilea?",
+    "options": [
+      "1431",
+      "1450",
+      "1460",
+      "1511"
+    ],
+    "answer": 2,
+    "why": "L'università di Basilea nasce nel 1460, pochi anni dopo l'invenzione della stampa.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-12",
+    "type": "tf",
+    "q": "L'Umanesimo e il Rinascimento arrivano in Svizzera attraverso Basilea.",
+    "answer": true,
+    "why": "Umanesimo e Rinascimento arrivano in Svizzera attraverso Basilea, città della stampa e, dal 1460, dell'università.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-13",
+    "type": "match",
+    "q": "Abbina ogni persona alla sua descrizione.",
+    "pairs": [
+      [
+        "Johannes Gutenberg",
+        "Orafo tedesco"
+      ],
+      [
+        "Paracelso",
+        "Medico svizzero"
+      ],
+      [
+        "Erasmo da Rotterdam",
+        "Studioso olandese"
+      ],
+      [
+        "Lucas Cranach il Vecchio",
+        "Autore di incisioni sul papa"
+      ]
+    ],
+    "why": "Gutenberg era un orafo tedesco, Paracelso un medico svizzero, Erasmo uno studioso olandese; Cranach il Vecchio confrontò Gesù e il papa con due incisioni.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-14",
+    "type": "mc",
+    "q": "Quale opera pubblica Erasmo a Basilea nel 1511?",
+    "options": [
+      "Le 95 tesi",
+      "L'Elogio della follia",
+      "La bolla Exsurge Domine",
+      "Il Nuovo Testamento in tedesco"
+    ],
+    "answer": 1,
+    "why": "Nel 1511 Erasmo pubblica a Basilea l'Elogio della follia.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-15",
+    "type": "write",
+    "q": "In che anno Erasmo pubblica l'Elogio della follia? Scrivi l'anno in cifre.",
+    "answers": [
+      "1511"
+    ],
+    "why": "L'Elogio della follia esce a Basilea nel 1511.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-16",
+    "type": "write",
+    "q": "Chi è l'autore dell'Elogio della follia? Scrivi il nome.",
+    "answers": [
+      "Erasmo",
+      "Erasmo da Rotterdam"
+    ],
+    "why": "L'Elogio della follia è di Erasmo da Rotterdam, che lo pubblica a Basilea nel 1511.",
+    "src": "§3 · Erasmo e Cranach"
+  },
+  {
+    "id": "stampa-17",
+    "type": "mc",
+    "q": "Che cosa rimette al centro l'Umanesimo?",
+    "options": [
+      "Il papa",
+      "La Bibbia",
+      "La Chiesa",
+      "L'essere umano"
+    ],
+    "answer": 3,
+    "why": "L'Umanesimo rimette al centro l'essere umano, e questo porta Erasmo a riflettere sui problemi della Chiesa.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-18",
+    "type": "tf",
+    "q": "Per Erasmo il messaggio della Chiesa è molto vicino ai Vangeli.",
+    "answer": false,
+    "why": "È il contrario: per Erasmo il messaggio della Chiesa è molto distante dai Vangeli.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-19",
+    "type": "order",
+    "q": "Metti in ordine le fasi per stampare una pagina, dalla prima all'ultima.",
+    "items": [
+      "Comporre le righe",
+      "Inchiostrare i caratteri",
+      "Stampare con il torchio"
+    ],
+    "why": "Prima si compongono le righe con le lettere di metallo, poi si stende l'inchiostro, infine il torchio preme il foglio.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-20",
+    "type": "match",
+    "q": "Abbina ogni fase della stampa a ciò che succede.",
+    "pairs": [
+      [
+        "Comporre le righe",
+        "Il tipografo mette in fila le lettere"
+      ],
+      [
+        "Inchiostrare",
+        "L'aiutante usa i tamponi"
+      ],
+      [
+        "Stampare",
+        "Il torchio preme il foglio"
+      ]
+    ],
+    "why": "Il tipografo compone le righe lettera per lettera, l'aiutante stende l'inchiostro con i tamponi, il torchio preme il foglio sui caratteri.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-21",
+    "type": "tf",
+    "q": "Gli stessi caratteri di metallo servono per stampare più copie.",
+    "answer": true,
+    "why": "I caratteri si possono riusare: con la stessa composizione si stampano molte copie.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-22",
+    "type": "order",
+    "q": "Metti in ordine questi fatti, dal più antico al più recente.",
+    "items": [
+      "Gutenberg inventa la stampa",
+      "Nasce l'università di Basilea",
+      "Più di duecento città europee hanno una tipografia",
+      "Erasmo pubblica l'Elogio della follia"
+    ],
+    "why": "La stampa nasce verso il 1450, l'università di Basilea nel 1460; nel 1500 più di duecento città hanno una tipografia e l'Elogio della follia esce nel 1511.",
+    "src": "§3 · Basilea, capitale europea del libro"
+  },
+  {
+    "id": "stampa-23",
+    "type": "write",
+    "q": "Che cosa usa Erasmo nell'Elogio della follia per denunciare i problemi della Chiesa? Scrivi una parola.",
+    "answers": [
+      "ironia",
+      "l'ironia"
+    ],
+    "why": "Nell'Elogio della follia Erasmo usa l'ironia per denunciare i problemi della Chiesa.",
+    "src": "§3 · Erasmo e Cranach"
+  },
+  {
+    "id": "stampa-24",
+    "type": "mc",
+    "q": "Secondo Erasmo, che cosa dovrebbero abbandonare i papi se imitassero davvero la vita di Cristo?",
+    "options": [
+      "Ricchezze, onori e cavalli",
+      "Digiuni, lacrime e preghiere",
+      "Prediche, studi e sospiri"
+    ],
+    "answer": 0,
+    "why": "Per Erasmo i papi dovrebbero lasciare i loro privilegi, come ricchezze, onori e cavalli.",
+    "src": "§3 · Erasmo e Cranach"
+  },
+  {
+    "id": "stampa-25",
+    "type": "mc",
+    "q": "Quale aspetto della vita di Gesù Cristo, secondo Erasmo, i papi dovrebbero imitare?",
+    "options": [
+      "Il dominio",
+      "La povertà",
+      "Le vittorie",
+      "Gli onori"
+    ],
+    "answer": 1,
+    "why": "Erasmo scrive che imitare la vita di Cristo vuol dire imitarne la povertà.",
+    "src": "§3 · Erasmo e Cranach"
+  },
+  {
+    "id": "stampa-26",
+    "type": "mc",
+    "q": "Che cosa mette a confronto Lucas Cranach il Vecchio nel suo pamphlet?",
+    "options": [
+      "Erasmo e Lutero",
+      "Il comportamento di Gesù Cristo e quello del papa",
+      "Basilea e Wittenberg",
+      "La stampa e la scrittura a mano"
+    ],
+    "answer": 1,
+    "why": "Cranach affianca due incisioni: da una parte il comportamento di Gesù Cristo, dall'altra quello del papa.",
+    "src": "§3 · Erasmo e Cranach"
+  },
+  {
+    "id": "stampa-27",
+    "type": "write",
+    "q": "Quale artista confronta Gesù e il papa con due incisioni affiancate? Scrivi il cognome.",
+    "answers": [
+      "Cranach",
+      "Lucas Cranach",
+      "Cranach il Vecchio",
+      "Lucas Cranach il Vecchio"
+    ],
+    "why": "È Lucas Cranach il Vecchio, che critica la Chiesa con le immagini di un pamphlet.",
+    "src": "§3 · Erasmo e Cranach"
+  },
+  {
+    "id": "stampa-28",
+    "type": "mc",
+    "q": "In che lingua scrive Erasmo, per persone colte?",
+    "options": [
+      "In tedesco",
+      "In latino",
+      "In olandese"
+    ],
+    "answer": 1,
+    "why": "Erasmo scrive in latino, per persone colte; Cranach invece disegna, per tutti.",
+    "src": "§3 · Erasmo e Cranach"
+  },
+  {
+    "id": "stampa-29",
+    "type": "tf",
+    "q": "Cranach critica la Chiesa con un libro in latino per persone colte.",
+    "answer": false,
+    "why": "No: è Erasmo a scrivere in latino per persone colte; Cranach disegna, per tutti.",
+    "src": "§3 · Erasmo e Cranach"
+  }
+]

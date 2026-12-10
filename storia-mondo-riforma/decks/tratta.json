@@ -1,0 +1,413 @@
+[
+  {
+    "id": "tratta-01",
+    "type": "mc",
+    "q": "Le piantagioni americane che avevano bisogno di braccia coltivavano soprattutto…",
+    "options": [
+      "canna da zucchero, cotone e tabacco",
+      "grano, riso e vite",
+      "patata, mais e pomodoro"
+    ],
+    "answer": 0,
+    "why": "Le piantagioni di canna da zucchero, cotone e tabacco avevano bisogno di molta manodopera.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-02",
+    "type": "mc",
+    "q": "In quali secoli milioni di africani vengono deportati attraverso l'Atlantico?",
+    "options": [
+      "Fra il Cinquecento e l'Ottocento",
+      "Fra il Quattrocento e il Seicento",
+      "Fra il Seicento e il Novecento"
+    ],
+    "answer": 0,
+    "why": "La tratta atlantica va dal Cinquecento all'Ottocento.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-03",
+    "type": "mc",
+    "q": "Quante persone furono deportate in tutto fra Africa e Americhe, secondo la tabella?",
+    "options": [
+      "6 052 000",
+      "9 391 000",
+      "1 898 000",
+      "1 316 000"
+    ],
+    "answer": 1,
+    "why": "Il totale della tabella è 9 391 000 persone deportate.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-04",
+    "type": "match",
+    "q": "Abbina ogni periodo al numero di persone deportate dall'Africa alle Americhe.",
+    "pairs": [
+      [
+        "1500–1600",
+        "125 000"
+      ],
+      [
+        "1601–1700",
+        "1 316 000"
+      ],
+      [
+        "1701–1810",
+        "6 052 000"
+      ],
+      [
+        "1811–1870",
+        "1 898 000"
+      ]
+    ],
+    "why": "125 000 nel Cinquecento, 1 316 000 nel Seicento, 6 052 000 nel 1701–1810 e 1 898 000 nel 1811–1870.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-05",
+    "type": "order",
+    "q": "Metti in ordine i periodi dal meno numeroso al più numeroso per persone deportate.",
+    "items": [
+      "1500–1600",
+      "1601–1700",
+      "1811–1870",
+      "1701–1810"
+    ],
+    "why": "125 000, poi 1 316 000, poi 1 898 000 e infine il massimo, 6 052 000.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-06",
+    "type": "mc",
+    "q": "In quale periodo la tratta raggiunge il massimo?",
+    "options": [
+      "1500–1600",
+      "1601–1700",
+      "1701–1810",
+      "1811–1870"
+    ],
+    "answer": 2,
+    "why": "Nel 1701–1810 furono deportate 6 052 000 persone, il numero più alto della tabella.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-07",
+    "type": "mc",
+    "q": "Nel periodo 1701–1810, quante persone venivano deportate in media ogni anno?",
+    "options": [
+      "Circa 55 000",
+      "Circa 6 000",
+      "Circa 600 000"
+    ],
+    "answer": 0,
+    "why": "6 052 000 persone in 110 anni fanno circa 55 000 persone all'anno.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-08",
+    "type": "tf",
+    "q": "Negli anni 1811–1870 la tratta era già stata dichiarata illegale da quasi tutti gli Stati europei.",
+    "answer": true,
+    "why": "Era già illegale per quasi tutti gli Stati europei, eppure continuò.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-09",
+    "type": "mc",
+    "q": "Nel 1811–1870, quando la tratta era già illegale, quante persone furono ancora deportate?",
+    "options": [
+      "125 000",
+      "1 316 000",
+      "1 898 000"
+    ],
+    "answer": 2,
+    "why": "Furono deportate ancora 1 898 000 persone, quasi due milioni.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-10",
+    "type": "mc",
+    "q": "Che cosa ci insegnano i quasi due milioni di deportati del 1811–1870?",
+    "options": [
+      "Che una legge non basta se non viene fatta rispettare",
+      "Che la tratta era ancora legale ovunque",
+      "Che le piantagioni non avevano più bisogno di braccia"
+    ],
+    "answer": 0,
+    "why": "La tratta era vietata, ma continuò: una legge non basta a cambiare la realtà se nessuno la fa rispettare.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-11",
+    "type": "write",
+    "q": "Come si chiamava la nave negriera del famoso disegno degli abolizionisti? Scrivi il nome.",
+    "answers": [
+      "Brookes",
+      "la Brookes"
+    ],
+    "why": "È la nave negriera Brookes.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-12",
+    "type": "write",
+    "q": "In che anno fu realizzato il disegno della nave Brookes? Scrivi l'anno.",
+    "answers": [
+      "1788"
+    ],
+    "why": "Il disegno fu realizzato nel 1788.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-13",
+    "type": "mc",
+    "q": "Chi realizzò il disegno della nave Brookes?",
+    "options": [
+      "I negrieri inglesi",
+      "Gli abolizionisti inglesi",
+      "Il Parlamento inglese"
+    ],
+    "answer": 1,
+    "why": "Lo fecero gli abolizionisti inglesi, cioè gli avversari dei negrieri.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-14",
+    "type": "write",
+    "q": "Quante persone era autorizzata a trasportare la nave Brookes? Scrivi il numero.",
+    "answers": [
+      "454"
+    ],
+    "why": "La Brookes era autorizzata a trasportare 454 persone.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-15",
+    "type": "mc",
+    "q": "A che cosa doveva servire il disegno della nave Brookes?",
+    "options": [
+      "A convincere il Parlamento inglese ad abolire la tratta",
+      "A mostrare ai negrieri come caricare più persone",
+      "A raccontare una rivolta a bordo"
+    ],
+    "answer": 0,
+    "why": "Gli abolizionisti volevano convincere il Parlamento inglese ad abolire la tratta, mostrando come venivano stipati gli uomini.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-16",
+    "type": "tf",
+    "q": "Il disegno della Brookes è una scena drammatica, non una pianta tecnica.",
+    "answer": false,
+    "why": "È il contrario: è una pianta tecnica, che mostra come venivano stipati gli uomini.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-17",
+    "type": "mc",
+    "q": "Quanto durava la traversata dell'Atlantico su una nave negriera?",
+    "options": [
+      "Da due a tre giorni",
+      "Dalle sei alle dieci settimane",
+      "Da sei a dieci mesi"
+    ],
+    "answer": 1,
+    "why": "La traversata durava dalle sei alle dieci settimane.",
+    "src": "§2 · Educazione civica: la tratta atlantica"
+  },
+  {
+    "id": "tratta-18",
+    "type": "write",
+    "q": "Bartolomé de Las Casas era un frate di quale ordine? Scrivi l'aggettivo (frate ___).",
+    "answers": [
+      "domenicano"
+    ],
+    "why": "Las Casas era un frate domenicano.",
+    "src": "§2 · Educazione civica: le voci che dissero di no"
+  },
+  {
+    "id": "tratta-19",
+    "type": "write",
+    "q": "In che anno Las Casas scrive la Brevissima relazione della distruzione delle Indie? Scrivi l'anno.",
+    "answers": [
+      "1552"
+    ],
+    "why": "Las Casas scrive la sua Brevísima relación nel 1552.",
+    "src": "§2 · Educazione civica: le voci che dissero di no"
+  },
+  {
+    "id": "tratta-20",
+    "type": "mc",
+    "q": "Che tipo di fonte è la Brevissima relazione di Las Casas?",
+    "options": [
+      "Una fonte scritta",
+      "Una fonte iconografica",
+      "Una fonte materiale"
+    ],
+    "answer": 0,
+    "why": "È un testo, quindi una fonte scritta.",
+    "src": "§2 · Educazione civica: le voci che dissero di no"
+  },
+  {
+    "id": "tratta-21",
+    "type": "mc",
+    "q": "Con quale immagine Las Casas descrive gli indios?",
+    "options": [
+      "«Pecore mansuete»",
+      "«Lupi e tigri e leoni crudelissimi»",
+      "«Veri padroni delle loro cose»"
+    ],
+    "answer": 0,
+    "why": "Las Casas chiama gli indios «pecore mansuete»: genti semplici, umili e pacifiche.",
+    "src": "§2 · Educazione civica: le voci che dissero di no"
+  },
+  {
+    "id": "tratta-22",
+    "type": "mc",
+    "q": "Con quale immagine Las Casas descrive gli spagnoli entrati fra gli indios?",
+    "options": [
+      "«Pecore mansuete»",
+      "Genti semplici e obbedienti",
+      "«Lupi e tigri e leoni crudelissimi affamati»"
+    ],
+    "answer": 2,
+    "why": "Per Las Casas gli spagnoli entrarono fra gli indios come lupi, tigri e leoni affamati.",
+    "src": "§2 · Educazione civica: le voci che dissero di no"
+  },
+  {
+    "id": "tratta-23",
+    "type": "mc",
+    "q": "Secondo Las Casas, qual è la causa vera delle stragi?",
+    "options": [
+      "Le malattie",
+      "L'oro",
+      "La diversità di religione"
+    ],
+    "answer": 1,
+    "why": "Per Las Casas i cristiani uccisero per avere l'oro e arricchirsi in pochissimo tempo.",
+    "src": "§2 · Educazione civica: le voci che dissero di no"
+  },
+  {
+    "id": "tratta-24",
+    "type": "tf",
+    "q": "Prima di diventare domenicano, Las Casas era stato lui stesso proprietario di terre e di indios.",
+    "answer": true,
+    "why": "Las Casas aveva posseduto terre e indios prima di farsi frate.",
+    "src": "§2 · Educazione civica: le voci che dissero di no"
+  },
+  {
+    "id": "tratta-25",
+    "type": "mc",
+    "q": "Perché chiamare gli indios «pecore mansuete» non è solo un complimento?",
+    "options": [
+      "Perché è anche un modo di guardarli dall'alto",
+      "Perché è un insulto inventato dai negrieri",
+      "Perché li accusa di essere crudeli"
+    ],
+    "answer": 0,
+    "why": "È un elogio, ma è anche un modo di guardare gli indios dall'alto.",
+    "src": "§2 · Educazione civica: le voci che dissero di no"
+  },
+  {
+    "id": "tratta-26",
+    "type": "mc",
+    "q": "Chi sostiene nel 1539 che gli indios sono «veri padroni delle loro cose»?",
+    "options": [
+      "Bartolomé de Las Casas",
+      "Francisco de Vitoria",
+      "Erasmo da Rotterdam"
+    ],
+    "answer": 1,
+    "why": "Fu il teologo Francisco de Vitoria, nel 1539.",
+    "src": "§2 · Educazione civica: le voci che dissero di no"
+  },
+  {
+    "id": "tratta-27",
+    "type": "write",
+    "q": "In quale università Francisco de Vitoria difende i diritti degli indios nel 1539? Scrivi il nome della città.",
+    "answers": [
+      "Salamanca"
+    ],
+    "why": "Vitoria parla all'università di Salamanca.",
+    "src": "§2 · Educazione civica: le voci che dissero di no"
+  },
+  {
+    "id": "tratta-28",
+    "type": "mc",
+    "q": "Che cosa sostiene Francisco de Vitoria sugli indios?",
+    "options": [
+      "Che devono convertirsi per avere diritto alla loro terra",
+      "Che né il peccato né la diversità di religione tolgono loro la terra",
+      "Che il re di Spagna è il padrone delle loro cose"
+    ],
+    "answer": 1,
+    "why": "Per Vitoria né il peccato né una religione diversa tolgono a un popolo il diritto sulla propria terra.",
+    "src": "§2 · Educazione civica: le voci che dissero di no"
+  },
+  {
+    "id": "tratta-29",
+    "type": "tf",
+    "q": "Le idee di Vitoria sono una delle prime volte in cui si afferma che certi diritti valgono per tutti gli esseri umani.",
+    "answer": true,
+    "why": "Vitoria è fra i primi ad affermare diritti validi per tutti.",
+    "src": "§2 · Educazione civica: le voci che dissero di no"
+  },
+  {
+    "id": "tratta-30",
+    "type": "write",
+    "q": "In che anno viene proclamata la Dichiarazione universale dei diritti umani? Scrivi l'anno.",
+    "answers": [
+      "1948"
+    ],
+    "why": "La Dichiarazione universale dei diritti umani è del 1948.",
+    "src": "§2 · Educazione civica: le voci che dissero di no"
+  },
+  {
+    "id": "tratta-31",
+    "type": "mc",
+    "q": "Che cosa dice l'articolo 1 della Dichiarazione universale dei diritti umani?",
+    "options": [
+      "Che gli indios sono veri padroni delle loro cose",
+      "Che tutti gli esseri umani nascono liberi ed eguali in dignità e diritti",
+      "Che una legge vale solo se viene fatta rispettare"
+    ],
+    "answer": 1,
+    "why": "L'articolo 1 afferma che tutti nascono liberi ed eguali in dignità e diritti.",
+    "src": "§2 · Educazione civica: le voci che dissero di no"
+  },
+  {
+    "id": "tratta-32",
+    "type": "match",
+    "q": "Abbina ogni persona o gruppo alla sua opera o azione.",
+    "pairs": [
+      [
+        "Bartolomé de Las Casas",
+        "Brevissima relazione della distruzione delle Indie"
+      ],
+      [
+        "Francisco de Vitoria",
+        "Lezioni all'università di Salamanca"
+      ],
+      [
+        "Abolizionisti inglesi",
+        "Disegno della nave Brookes"
+      ]
+    ],
+    "why": "Las Casas scrive la Brevissima relazione, Vitoria parla a Salamanca, gli abolizionisti disegnano la Brookes.",
+    "src": "§2 · Educazione civica: le voci che dissero di no"
+  },
+  {
+    "id": "tratta-33",
+    "type": "order",
+    "q": "Metti in ordine dal più antico al più recente.",
+    "items": [
+      "Vitoria parla a Salamanca",
+      "Las Casas scrive la Brevissima relazione",
+      "Disegno della nave Brookes",
+      "Dichiarazione universale dei diritti umani"
+    ],
+    "why": "1539, 1552, 1788, 1948.",
+    "src": "§2 · Educazione civica: le voci che dissero di no"
+  }
+]

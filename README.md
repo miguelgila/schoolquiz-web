@@ -7,8 +7,9 @@ A static hub of school-revision quizzes in Italian, hosted at [schoolquiz.giar.d
 | Quiz | Folder | Decks | Questions |
 |---|---|---|---|
 | Storia: Medioevo ed esplorazioni | `storia-medioevo-esplorazioni/` | 5: Città e mercanti, Passi alpini e commerci, Nascita della Confederazione, Età moderna e Rinascimento, Esplorazioni e conquiste | 168 |
+| Storia: il mondo diventa uno e la Riforma | `storia-mondo-riforma/` | 5: Il crollo delle Americhe, Lo scambio colombiano, La tratta e i diritti, Basilea e la stampa, Lutero | 150 |
 | Contesto Socioeconomico 2026 | `contesto-socioeconomico-2026/` | 5: Settori economici, I tre pilastri, Lavoro, turismo e commercio, Società e innovazione, Ambiente e politica | 168 |
-| Latino: primi passi | `latino-primi-passi/` | 4: Nomi, Verbi e paradigmi, Indicativo presente, Traduciamo | 98 |
+| Latino: primi passi | `latino-primi-passi/` | 5: Nomi, Verbi e paradigmi, Indicativo presente, Traduciamo, Traduci tu | 146 |
 | Scienze: le ossa | `scienze-ossa/` | 2 boards: Scheletro (19 slots), Cranio (7 slots) | 26 |
 
 Every question quiz also has a **Tutto** deck that mixes all its decks, with an equal share from each. *Scienze: le ossa* is a labelling quiz (see below), with no **Tutto**.

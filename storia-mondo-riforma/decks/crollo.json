@@ -1,0 +1,439 @@
+[
+  {
+    "id": "crollo-01",
+    "type": "mc",
+    "q": "Secondo le stime degli storici, quanti abitanti aveva il Messico centrale nel 1519, all'arrivo degli spagnoli?",
+    "options": [
+      "25 200 000",
+      "16 800 000",
+      "6 300 000",
+      "1 075 000"
+    ],
+    "answer": 0,
+    "why": "Nel 1519 il Messico centrale contava circa 25 200 000 abitanti.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-02",
+    "type": "mc",
+    "q": "E quanti abitanti restavano nel Messico centrale nel 1605?",
+    "options": [
+      "1 375 000",
+      "1 900 000",
+      "1 075 000",
+      "2 650 000"
+    ],
+    "answer": 2,
+    "why": "Nel 1605 restavano circa 1 075 000 abitanti: meno di una persona su venti rispetto al 1519.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-03",
+    "type": "write",
+    "q": "Nella tabella della popolazione del Messico centrale, in quale anno ci sono 25 200 000 abitanti? Scrivi l'anno.",
+    "answers": [
+      "1519"
+    ],
+    "why": "Nel 1519, all'arrivo degli spagnoli, il Messico centrale aveva circa 25 200 000 abitanti.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-04",
+    "type": "match",
+    "q": "Abbina ogni anno al numero di abitanti del Messico centrale.",
+    "pairs": [
+      [
+        "1519",
+        "25 200 000"
+      ],
+      [
+        "1532",
+        "16 800 000"
+      ],
+      [
+        "1548",
+        "6 300 000"
+      ],
+      [
+        "1568",
+        "2 650 000"
+      ]
+    ],
+    "why": "La popolazione scende da 25 200 000 (1519) a 16 800 000 (1532), poi a 6 300 000 (1548) e a 2 650 000 (1568).",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-05",
+    "type": "match",
+    "q": "Abbina ogni anno al numero di abitanti del Messico centrale.",
+    "pairs": [
+      [
+        "1580",
+        "1 900 000"
+      ],
+      [
+        "1595",
+        "1 375 000"
+      ],
+      [
+        "1605",
+        "1 075 000"
+      ]
+    ],
+    "why": "Alla fine del secolo il calo continua: 1 900 000 nel 1580, 1 375 000 nel 1595, 1 075 000 nel 1605.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-06",
+    "type": "mc",
+    "q": "In quale intervallo della tabella la popolazione del Messico centrale cala di più?",
+    "options": [
+      "Fra il 1519 e il 1532",
+      "Fra il 1532 e il 1548",
+      "Fra il 1548 e il 1568",
+      "Fra il 1568 e il 1580"
+    ],
+    "answer": 1,
+    "why": "Fra il 1532 e il 1548 si passa da 16 800 000 a 6 300 000 abitanti: è il calo più forte della tabella.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-07",
+    "type": "mc",
+    "q": "Di quante persone diminuisce la popolazione del Messico centrale fra il 1532 e il 1548?",
+    "options": [
+      "6 300 000",
+      "10 500 000",
+      "24 125 000"
+    ],
+    "answer": 1,
+    "why": "Da 16 800 000 a 6 300 000: sono 10 500 000 persone in meno.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-08",
+    "type": "mc",
+    "q": "Di quante persone diminuisce in tutto la popolazione del Messico centrale fra il 1519 e il 1605?",
+    "options": [
+      "10 500 000",
+      "25 200 000",
+      "24 125 000"
+    ],
+    "answer": 2,
+    "why": "Da 25 200 000 a 1 075 000: la popolazione diminuisce di 24 125 000 persone.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-09",
+    "type": "write",
+    "q": "Fra il 1519 e il 1605 la popolazione del Messico centrale diminuisce di circa quanti punti percentuali? Scrivi il numero, senza il segno %.",
+    "answers": [
+      "96"
+    ],
+    "why": "24 125 000 persone in meno su 25 200 000 sono circa il 96 %.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-10",
+    "type": "tf",
+    "q": "Nel 1605 nel Messico centrale resta meno di una persona su venti rispetto al 1519.",
+    "answer": true,
+    "why": "Da 25 200 000 si scende a 1 075 000: meno di una persona su venti.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-11",
+    "type": "mc",
+    "q": "Qual è la causa principale del crollo della popolazione indigena?",
+    "options": [
+      "Le armi degli spagnoli",
+      "Le malattie portate dagli europei",
+      "Il lavoro nelle miniere",
+      "Le guerre fra gli Inca"
+    ],
+    "answer": 1,
+    "why": "La causa principale furono i virus, cioè le malattie, che gli europei portarono con sé.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-12",
+    "type": "write",
+    "q": "Completa il titolo dell'articolo del Corriere della Sera (1992): «I ___, la vera arma segreta dei conquistadores spagnoli». Scrivi la parola che manca.",
+    "answers": [
+      "virus"
+    ],
+    "why": "Secondo l'articolo, l'arma segreta dei conquistadores furono i virus.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-13",
+    "type": "tf",
+    "q": "Secondo l'articolo, gli europei sconfissero gli Amerindi soprattutto perché erano più intelligenti e avevano armi migliori.",
+    "answer": false,
+    "why": "L'articolo dice il contrario: non contò tanto la superiorità d'intelligenza, di strategia o d'armi, ma innanzitutto i germi.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-14",
+    "type": "mc",
+    "q": "Secondo l'articolo, quale malattia portò, si ritiene, la prima epidemia nelle Americhe, alla fine del 1493?",
+    "options": [
+      "Il vaiolo",
+      "La sifilide",
+      "L'influenza",
+      "La peste"
+    ],
+    "answer": 2,
+    "why": "Si ritiene che la prima epidemia sia arrivata con virus influenzali portati da una scrofa imbarcata da Colombo nelle Canarie.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-15",
+    "type": "tf",
+    "q": "La scrofa che, si ritiene, portò i virus influenzali fu imbarcata da Colombo nelle Canarie durante il suo secondo viaggio.",
+    "answer": true,
+    "why": "Fu imbarcata nelle Canarie durante il secondo viaggio, alla fine del 1493.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-16",
+    "type": "mc",
+    "q": "Durante la fondazione di quale città, alla fine del 1493, si ammalarono quasi tutti, spagnoli e amerindi?",
+    "options": [
+      "Potosí",
+      "La Isabela",
+      "Zacatecas"
+    ],
+    "answer": 1,
+    "why": "Durante la fondazione di La Isabela si ammalarono quasi tutti, sia spagnoli sia amerindi.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-17",
+    "type": "write",
+    "q": "In che anno il vaiolo arrivò in Perù, prima di Pizarro? Scrivi l'anno.",
+    "answers": [
+      "1524"
+    ],
+    "why": "Il vaiolo arrivò in Perù nel 1524 e decimò i difensori prima ancora che arrivasse Pizarro.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-18",
+    "type": "mc",
+    "q": "Quale imperatore inca morì nella prima ondata epidemica in Perù?",
+    "options": [
+      "Atahualpa",
+      "Huáscar",
+      "Huayna Capac"
+    ],
+    "answer": 2,
+    "why": "Fra le vittime della prima ondata ci furono l'imperatore Huayna Capac e il principe ereditario Ninan Cuyoche.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-19",
+    "type": "write",
+    "q": "Dopo la morte dell'imperatore, Atahualpa e suo fratello si contesero il trono inca in una guerra civile. Scrivi il nome del fratello.",
+    "answers": [
+      "Huáscar"
+    ],
+    "why": "Atahualpa e Huáscar si contesero il trono con una guerra civile.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-20",
+    "type": "tf",
+    "q": "La guerra civile fra Atahualpa e Huáscar rese gli Inca più forti contro gli spagnoli.",
+    "answer": false,
+    "why": "Al contrario: la guerra civile rese gli Inca ancora più vulnerabili.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-21",
+    "type": "mc",
+    "q": "Perché molti Amerindi credettero che il dio dei conquistadores si accanisse contro di loro?",
+    "options": [
+      "Perché la malattia colpiva loro e molto meno i «bianchi»",
+      "Perché gli spagnoli avevano armi migliori",
+      "Perché l'oro delle miniere finiva in Spagna"
+    ],
+    "answer": 0,
+    "why": "La malattia colpiva soprattutto loro e molto meno i bianchi; anche per l'opera dei missionari pensarono a una punizione divina.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-22",
+    "type": "mc",
+    "q": "Secondo la tabella dell'articolo, quale malattia passò dalle Americhe al Vecchio Mondo?",
+    "options": [
+      "Il vaiolo",
+      "Il morbillo",
+      "La sifilide",
+      "La lebbra"
+    ],
+    "answer": 2,
+    "why": "Dalle Americhe al Vecchio Mondo passò la sifilide; vaiolo, morbillo e lebbra fecero il viaggio inverso.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-23",
+    "type": "mc",
+    "q": "Nella tabella dell'articolo, quale di queste malattie è indicata come dubbia fra quelle portate dal Vecchio Mondo alle Americhe?",
+    "options": [
+      "La malaria",
+      "Il vaiolo",
+      "La varicella",
+      "La scarlattina"
+    ],
+    "answer": 0,
+    "why": "Malaria, febbre gialla e tifo esantematico sono segnati come dubbi; vaiolo, varicella e scarlattina invece sono sicuri.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-24",
+    "type": "mc",
+    "q": "Perché gli europei non incontrarono altrettante malattie nel Nuovo Mondo?",
+    "options": [
+      "Si curavano con la china e il curaro",
+      "Da secoli erano in contatto con germi asiatici e africani",
+      "Restavano quasi sempre sulle navi"
+    ],
+    "answer": 1,
+    "why": "Il contatto da molti secoli con germi stranieri, asiatici e africani, aveva dato loro molte difese.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-25",
+    "type": "write",
+    "q": "Grazie al contatto con germi stranieri, gli europei si erano creati un bagaglio di difese. Come si chiamano? Scrivi la parola.",
+    "answers": [
+      "anticorpi",
+      "gli anticorpi"
+    ],
+    "why": "Gli europei si erano creati un bagaglio di anticorpi.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-26",
+    "type": "mc",
+    "q": "Quale di questi farmaci il Vecchio Mondo ricevette dall'America?",
+    "options": [
+      "Il caffè",
+      "La china",
+      "La canna da zucchero",
+      "Il riso"
+    ],
+    "answer": 1,
+    "why": "Dall'America arrivarono farmaci e droghe come la coca, la china e il curaro.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  },
+  {
+    "id": "crollo-27",
+    "type": "mc",
+    "q": "Verso che anno si conclude il periodo dei conquistadores?",
+    "options": [
+      "Verso il 1519",
+      "Verso il 1532",
+      "Verso il 1550",
+      "Verso il 1605"
+    ],
+    "answer": 2,
+    "why": "Verso il 1550 finisce il tempo dei conquistadores e comincia il governo delle autorità del re.",
+    "src": "§2 · Lo sfruttamento delle Americhe"
+  },
+  {
+    "id": "crollo-28",
+    "type": "mc",
+    "q": "Chi impone la sua sovranità sull'America dopo il periodo dei conquistadores?",
+    "options": [
+      "Il re di Spagna",
+      "Il papa",
+      "I capi dei conquistadores"
+    ],
+    "answer": 0,
+    "why": "Sull'America si impone la sovranità del re di Spagna e delle sue autorità amministrative.",
+    "src": "§2 · Lo sfruttamento delle Americhe"
+  },
+  {
+    "id": "crollo-29",
+    "type": "mc",
+    "q": "Qual è il cuore economico dell'impero spagnolo in America?",
+    "options": [
+      "Le piantagioni di caffè",
+      "Le miniere d'argento",
+      "Il commercio delle spezie"
+    ],
+    "answer": 1,
+    "why": "Il cuore economico dell'impero sono le miniere d'argento, come Potosí e Zacatecas.",
+    "src": "§2 · Lo sfruttamento delle Americhe"
+  },
+  {
+    "id": "crollo-30",
+    "type": "mc",
+    "q": "In quale paese si trova Potosí, con le sue miniere d'argento?",
+    "options": [
+      "In Messico",
+      "In Perù",
+      "In Bolivia"
+    ],
+    "answer": 2,
+    "why": "Potosí si trova in Bolivia; l'altra grande miniera, Zacatecas, è in Messico.",
+    "src": "§2 · Lo sfruttamento delle Americhe"
+  },
+  {
+    "id": "crollo-31",
+    "type": "tf",
+    "q": "Zacatecas, con le sue miniere d'argento, si trova in Messico.",
+    "answer": true,
+    "why": "Zacatecas è in Messico, Potosí in Bolivia.",
+    "src": "§2 · Lo sfruttamento delle Americhe"
+  },
+  {
+    "id": "crollo-32",
+    "type": "tf",
+    "q": "Per i conquistatori, gli indigeni erano «energia da consumare».",
+    "answer": true,
+    "why": "Nelle miniere e nelle piantagioni gli indigeni erano trattati come energia da consumare e la mortalità era altissima.",
+    "src": "§2 · Lo sfruttamento delle Americhe"
+  },
+  {
+    "id": "crollo-33",
+    "type": "order",
+    "q": "Metti in ordine la catena di cause ed effetti, dalla prima causa all'ultima conseguenza.",
+    "items": [
+      "Lavoro nelle miniere e nelle piantagioni",
+      "Mortalità altissima",
+      "La popolazione indigena crolla",
+      "Gli europei cercano manodopera in Africa"
+    ],
+    "why": "Il lavoro durissimo causa una mortalità altissima; la popolazione crolla e gli europei cercano braccia in Africa.",
+    "src": "§2 · Lo sfruttamento delle Americhe"
+  },
+  {
+    "id": "crollo-34",
+    "type": "mc",
+    "q": "Dove cercano nuova manodopera gli europei quando la popolazione indigena crolla?",
+    "options": [
+      "In Africa",
+      "Nelle Canarie",
+      "In Spagna"
+    ],
+    "answer": 0,
+    "why": "La trovano in Africa: comincia così la tratta degli schiavi.",
+    "src": "§2 · Lo sfruttamento delle Americhe"
+  },
+  {
+    "id": "crollo-35",
+    "type": "order",
+    "q": "Metti in ordine questi fatti dal più antico al più recente.",
+    "items": [
+      "Prima epidemia a La Isabela",
+      "Il vaiolo arriva in Perù",
+      "Conquista dell'impero inca",
+      "Fine del periodo dei conquistadores"
+    ],
+    "why": "Fine del 1493, 1524, 1532, verso il 1550.",
+    "src": "§2 · Il declino delle civiltà precolombiane"
+  }
+]

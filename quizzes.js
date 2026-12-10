@@ -8,6 +8,14 @@ window.QUIZZES = [
   "questions": 168
  },
  {
+  "id": "storia-mondo-riforma",
+  "path": "storia-mondo-riforma/",
+  "title": "Storia: il mondo diventa uno e la Riforma",
+  "subtitle": "3ª media · §2 Crollo delle Americhe, scambio colombiano e tratta · §3 La cristianità si spezza",
+  "decks": 5,
+  "questions": 150
+ },
+ {
   "id": "contesto-socioeconomico-2026",
   "path": "contesto-socioeconomico-2026/",
   "title": "Contesto Socioeconomico 2026",
