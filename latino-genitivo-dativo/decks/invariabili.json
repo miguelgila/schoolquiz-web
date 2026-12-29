@@ -1,0 +1,437 @@
+[
+  {
+    "id": "invariabili-01",
+    "type": "mc",
+    "q": "Che cosa significa l'avverbio «saepe»?",
+    "options": [
+      "sempre",
+      "spesso",
+      "già",
+      "ora"
+    ],
+    "answer": 1,
+    "why": "«Saepe» significa spesso; «sempre» si dice semper.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-02",
+    "type": "write",
+    "q": "Traduci in italiano l'avverbio «iam».",
+    "answers": [
+      "già",
+      "ormai"
+    ],
+    "why": "«Iam» significa già, ormai.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-03",
+    "type": "write",
+    "q": "Traduci in italiano l'avverbio «hic».",
+    "answers": [
+      "qui"
+    ],
+    "why": "«Hic» significa qui; «lì, là» si dice ibi.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-04",
+    "type": "write",
+    "q": "Traduci in italiano l'avverbio «ibi».",
+    "answers": [
+      "lì",
+      "là"
+    ],
+    "why": "«Ibi» significa lì, là; «qui» si dice hic.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-05",
+    "type": "write",
+    "q": "Traduci in italiano l'avverbio «nunc».",
+    "answers": [
+      "ora"
+    ],
+    "why": "«Nunc» significa ora.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-06",
+    "type": "write",
+    "q": "Traduci in italiano l'avverbio «semper».",
+    "answers": [
+      "sempre"
+    ],
+    "why": "«Semper» significa sempre; «spesso» si dice saepe.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-07",
+    "type": "write",
+    "q": "Scrivi in latino l'avverbio «spesso».",
+    "answers": [
+      "saepe"
+    ],
+    "why": "«Spesso» si dice saepe.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-08",
+    "type": "write",
+    "q": "Scrivi in latino l'avverbio «sempre».",
+    "answers": [
+      "semper"
+    ],
+    "why": "«Sempre» si dice semper.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-09",
+    "type": "write",
+    "q": "Scrivi in latino l'avverbio di tempo «ora».",
+    "answers": [
+      "nunc"
+    ],
+    "why": "L'avverbio «ora» si dice nunc. Non confonderlo con i nomi hora (l'ora dell'orologio) e ora (la spiaggia).",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-10",
+    "type": "write",
+    "q": "Scrivi in latino l'avverbio «qui».",
+    "answers": [
+      "hic"
+    ],
+    "why": "«Qui» si dice hic.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-11",
+    "type": "write",
+    "q": "Scrivi in latino la congiunzione «ma».",
+    "answers": [
+      "sed"
+    ],
+    "why": "«Ma» si dice sed.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-12",
+    "type": "write",
+    "q": "Scrivi in latino una parola staccata che significa «e» (ce ne sono tre, va bene una qualsiasi).",
+    "answers": [
+      "et",
+      "atque",
+      "ac"
+    ],
+    "why": "«E» si dice et, atque o ac; c'è anche -que, che però si attacca alla parola.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-13",
+    "type": "write",
+    "q": "Scrivi in latino una congiunzione che significa «o, oppure» (ce ne sono due, va bene una qualsiasi).",
+    "answers": [
+      "aut",
+      "vel"
+    ],
+    "why": "«O, oppure» si dice aut o vel.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-14",
+    "type": "tf",
+    "q": "«Saepe» è una congiunzione.",
+    "answer": false,
+    "why": "«Saepe» (spesso) è un avverbio. Le congiunzioni della lista sono et, atque, ac, -que, sed, aut, vel.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-15",
+    "type": "mc",
+    "q": "Quale di queste parole è una congiunzione?",
+    "options": [
+      "semper",
+      "ibi",
+      "sed",
+      "nunc"
+    ],
+    "answer": 2,
+    "why": "«Sed» (ma) è una congiunzione; semper, ibi e nunc sono avverbi.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-16",
+    "type": "mc",
+    "q": "Quale di queste parole è un avverbio?",
+    "options": [
+      "aut",
+      "atque",
+      "iam",
+      "vel"
+    ],
+    "answer": 2,
+    "why": "«Iam» (già, ormai) è un avverbio; aut, atque e vel sono congiunzioni.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-17",
+    "type": "match",
+    "q": "Abbina ogni avverbio al suo significato.",
+    "pairs": [
+      [
+        "hic",
+        "qui"
+      ],
+      [
+        "ibi",
+        "lì, là"
+      ],
+      [
+        "nunc",
+        "ora"
+      ],
+      [
+        "semper",
+        "sempre"
+      ],
+      [
+        "iam",
+        "già, ormai"
+      ]
+    ],
+    "why": "Hic = qui, ibi = lì, là, nunc = ora, semper = sempre, iam = già, ormai.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-18",
+    "type": "match",
+    "q": "Abbina ogni parola al suo significato.",
+    "pairs": [
+      [
+        "et",
+        "e"
+      ],
+      [
+        "sed",
+        "ma"
+      ],
+      [
+        "vel",
+        "o, oppure"
+      ],
+      [
+        "saepe",
+        "spesso"
+      ]
+    ],
+    "why": "Et = e, sed = ma, vel = o, oppure, saepe = spesso.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-19",
+    "type": "mc",
+    "q": "In quale gruppo tutte e tre le parole significano «e»?",
+    "options": [
+      "et, atque, ac",
+      "aut, vel, sed",
+      "et, aut, ac",
+      "sed, atque, vel"
+    ],
+    "answer": 0,
+    "why": "Et, atque e ac significano tutte «e». Aut e vel significano «o», sed significa «ma».",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-20",
+    "type": "tf",
+    "q": "«Aut» e «vel» hanno lo stesso significato.",
+    "answer": true,
+    "why": "Aut e vel significano entrambe «o, oppure».",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-21",
+    "type": "tf",
+    "q": "Avverbi e congiunzioni cambiano desinenza, come i nomi.",
+    "answer": false,
+    "why": "Avverbi e congiunzioni sono parti del discorso invariabili: non cambiano mai desinenza.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-22",
+    "type": "mc",
+    "q": "«Rosa violaque» significa la stessa cosa di…",
+    "options": [
+      "rosa et viola",
+      "rosa aut viola",
+      "rosa sed viola"
+    ],
+    "answer": 0,
+    "why": "-que significa «e»: «rosa violaque» = «rosa et viola», la rosa e la viola.",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-23",
+    "type": "tf",
+    "q": "La congiunzione -que si attacca alla fine della prima parola.",
+    "answer": false,
+    "why": "-que è enclitico: si attacca alla fine della seconda parola, come in «rosa violaque».",
+    "src": "VOC.3 · Parti del discorso invariabili"
+  },
+  {
+    "id": "invariabili-24",
+    "type": "write",
+    "q": "Riscrivi «poeta et nauta» usando -que al posto di et.",
+    "answers": [
+      "poeta nautaque"
+    ],
+    "why": "-que si attacca alla seconda parola: «poeta nautaque» = «poeta et nauta», il poeta e il marinaio.",
+    "src": "VOC.3 · Parti del discorso invariabili (frase di esercizio)"
+  },
+  {
+    "id": "invariabili-25",
+    "type": "write",
+    "q": "Scrivi la parola latina che manca: «Puella … epistulam legit» = «La ragazza legge spesso la lettera».",
+    "answers": [
+      "saepe"
+    ],
+    "why": "«Spesso» è saepe: «Puella saepe epistulam legit».",
+    "src": "VOC.3 · Parti del discorso invariabili (frase di esercizio)"
+  },
+  {
+    "id": "invariabili-26",
+    "type": "write",
+    "q": "Scrivi la parola latina che manca: «Poeta … venit» = «Il poeta non viene».",
+    "answers": [
+      "non"
+    ],
+    "why": "La negazione è non: «Poeta non venit».",
+    "src": "VOC.3 · Parti del discorso invariabili (frase di esercizio)"
+  },
+  {
+    "id": "invariabili-27",
+    "type": "write",
+    "q": "Scrivi la parola latina che manca: «… silvam video» = «Lì vedo il bosco».",
+    "answers": [
+      "ibi"
+    ],
+    "why": "«Lì» è ibi: «Ibi silvam video».",
+    "src": "VOC.3 · Parti del discorso invariabili (frase di esercizio)"
+  },
+  {
+    "id": "invariabili-28",
+    "type": "write",
+    "q": "Scrivi la parola latina che manca: «Agricola pugnat, … poeta legit» = «Il contadino combatte, ma il poeta legge».",
+    "answers": [
+      "sed"
+    ],
+    "why": "«Ma» è sed: «Agricola pugnat, sed poeta legit».",
+    "src": "VOC.3 · Parti del discorso invariabili (frase di esercizio)"
+  },
+  {
+    "id": "invariabili-29",
+    "type": "write",
+    "q": "Scrivi la parola latina che manca: «Puella legit … scribit» = «La ragazza legge o scrive».",
+    "answers": [
+      "aut",
+      "vel"
+    ],
+    "why": "«O» è aut oppure vel: «Puella legit aut scribit».",
+    "src": "VOC.3 · Parti del discorso invariabili (frase di esercizio)"
+  },
+  {
+    "id": "invariabili-30",
+    "type": "mc",
+    "q": "Come si traduce «Nunc discipula scribit»?",
+    "options": [
+      "Ora l'allieva scrive.",
+      "L'allieva scrive sempre.",
+      "L'allieva scrive spesso.",
+      "Lì l'allieva scrive."
+    ],
+    "answer": 0,
+    "why": "Nunc = ora: «Ora l'allieva scrive».",
+    "src": "VOC.3 · Parti del discorso invariabili (frase di esercizio)"
+  },
+  {
+    "id": "invariabili-31",
+    "type": "mc",
+    "q": "Come si traduce «Hic nauta pugnat»?",
+    "options": [
+      "Lì combatte il marinaio.",
+      "Qui combatte il marinaio.",
+      "Ora combatte il marinaio.",
+      "Il marinaio non combatte."
+    ],
+    "answer": 1,
+    "why": "Hic = qui: «Qui combatte il marinaio». «Lì» sarebbe ibi.",
+    "src": "VOC.3 · Parti del discorso invariabili (frase di esercizio)"
+  },
+  {
+    "id": "invariabili-32",
+    "type": "mc",
+    "q": "Come si traduce «Puella iam legit»?",
+    "options": [
+      "La ragazza legge sempre.",
+      "La ragazza non legge.",
+      "La ragazza legge spesso.",
+      "La ragazza legge già."
+    ],
+    "answer": 3,
+    "why": "Iam = già: «La ragazza legge già».",
+    "src": "VOC.3 · Parti del discorso invariabili (frase di esercizio)"
+  },
+  {
+    "id": "invariabili-33",
+    "type": "mc",
+    "q": "Come si traduce «Magistra atque discipula legunt»?",
+    "options": [
+      "La maestra o l'allieva leggono.",
+      "La maestra e l'allieva leggono.",
+      "La maestra e l'allieva scrivono.",
+      "La maestra e l'allieva vengono."
+    ],
+    "answer": 1,
+    "why": "Atque = e, legunt = leggono: «La maestra e l'allieva leggono».",
+    "src": "VOC.3 · Parti del discorso invariabili (frase di esercizio)"
+  },
+  {
+    "id": "invariabili-34",
+    "type": "write",
+    "q": "Traduci in italiano: «Filia non respondet».",
+    "answers": [
+      "La figlia non risponde"
+    ],
+    "why": "Filia = la figlia (soggetto), non = non, respondet = risponde.",
+    "src": "VOC.3 · Parti del discorso invariabili (frase di esercizio)"
+  },
+  {
+    "id": "invariabili-35",
+    "type": "write",
+    "q": "Traduci in italiano: «Agricola semper pugnat».",
+    "answers": [
+      "Il contadino combatte sempre",
+      "Il contadino sempre combatte",
+      "Sempre il contadino combatte",
+      "L'agricoltore combatte sempre",
+      "L'agricoltore sempre combatte",
+      "Sempre l'agricoltore combatte"
+    ],
+    "why": "Agricola = il contadino (soggetto), semper = sempre, pugnat = combatte.",
+    "src": "VOC.3 · Parti del discorso invariabili (frase di esercizio)"
+  },
+  {
+    "id": "invariabili-36",
+    "type": "write",
+    "q": "Scrivi in latino usando -que: «La padrona e la serva vengono».",
+    "answers": [
+      "Domina ancillaque veniunt",
+      "Veniunt domina ancillaque",
+      "Ancilla dominaque veniunt",
+      "Veniunt ancilla dominaque"
+    ],
+    "why": "-que si attacca alla seconda parola: «Domina ancillaque veniunt». In latino l'ordine delle parole è libero.",
+    "src": "VOC.3 · Parti del discorso invariabili (frase di esercizio)"
+  }
+]

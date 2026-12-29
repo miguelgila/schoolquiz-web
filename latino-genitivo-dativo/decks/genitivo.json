@@ -1,0 +1,453 @@
+[
+  {
+    "id": "genitivo-01",
+    "type": "mc",
+    "q": "Quale funzione logica esprime il genitivo?",
+    "options": [
+      "Complemento di specificazione",
+      "Complemento di termine",
+      "Complemento oggetto",
+      "Soggetto"
+    ],
+    "answer": 0,
+    "why": "Il genitivo esprime il complemento di specificazione: «la figlia del contadino».",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-02",
+    "type": "mc",
+    "q": "Qual è la desinenza del genitivo plurale nella 1ª declinazione?",
+    "options": [
+      "-ae",
+      "-arum",
+      "-is",
+      "-as"
+    ],
+    "answer": 1,
+    "why": "Genitivo singolare -ae, genitivo plurale -arum: agricolae, agricolarum.",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-03",
+    "type": "mc",
+    "q": "Qual è la desinenza del genitivo singolare nella 1ª declinazione?",
+    "options": [
+      "-am",
+      "-arum",
+      "-ae",
+      "-is"
+    ],
+    "answer": 2,
+    "why": "Il genitivo singolare finisce in -ae: agricolae = del contadino.",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-04",
+    "type": "mc",
+    "q": "Quali tre forme della 1ª declinazione finiscono in -ae?",
+    "options": [
+      "Genitivo singolare, dativo singolare, nominativo plurale",
+      "Genitivo plurale, dativo plurale, nominativo singolare",
+      "Genitivo singolare, accusativo singolare, nominativo plurale",
+      "Genitivo singolare, dativo plurale, accusativo plurale"
+    ],
+    "answer": 0,
+    "why": "-ae vale per tre forme: genitivo e dativo singolare e nominativo plurale. Il resto della frase aiuta a capire quale.",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-05",
+    "type": "match",
+    "q": "Abbina ogni caso della 1ª declinazione alla sua desinenza.",
+    "pairs": [
+      [
+        "Genitivo singolare",
+        "-ae"
+      ],
+      [
+        "Genitivo plurale",
+        "-arum"
+      ],
+      [
+        "Accusativo singolare",
+        "-am"
+      ],
+      [
+        "Accusativo plurale",
+        "-as"
+      ]
+    ],
+    "why": "Genitivo -ae, -arum; accusativo -am, -as.",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-06",
+    "type": "write",
+    "q": "Scrivi il genitivo plurale di «puella».",
+    "answers": [
+      "puellarum"
+    ],
+    "why": "Il genitivo plurale si forma con -arum: puellarum = delle ragazze.",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-07",
+    "type": "write",
+    "q": "Scrivi il genitivo singolare di «magistra».",
+    "answers": [
+      "magistrae"
+    ],
+    "why": "Il genitivo singolare si forma con -ae: magistrae = della maestra.",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-08",
+    "type": "write",
+    "q": "Scrivi il genitivo plurale di «nauta».",
+    "answers": [
+      "nautarum"
+    ],
+    "why": "Anche i nomi maschili della 1ª declinazione fanno il genitivo plurale in -arum: nautarum = dei marinai.",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-09",
+    "type": "write",
+    "q": "Scrivi il genitivo plurale di «agricola».",
+    "answers": [
+      "agricolarum"
+    ],
+    "why": "Agricolarum = dei contadini, come in «Agricolarum filiae rosas legunt».",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-10",
+    "type": "write",
+    "q": "Scrivi il genitivo plurale di «incola».",
+    "answers": [
+      "incolarum"
+    ],
+    "why": "Incola è maschile ma è della 1ª declinazione: genitivo plurale incolarum = degli abitanti.",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-11",
+    "type": "tf",
+    "q": "In italiano il genitivo si rende con la preposizione «di», semplice o articolata (del, della, dei, delle…).",
+    "answer": true,
+    "why": "Il complemento di specificazione si rende con «di»: «la gloria dei poeti».",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-12",
+    "type": "mc",
+    "q": "Un nome al genitivo, insieme alla parola da cui dipende, forma un…",
+    "options": [
+      "Gruppo logico",
+      "Predicato verbale",
+      "Complemento di termine"
+    ],
+    "answer": 0,
+    "why": "Il genitivo è «attaccato» a un'altra parola, quasi sempre un nome, e con essa fa gruppo logico.",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-13",
+    "type": "tf",
+    "q": "In latino il nome al genitivo spesso viene prima del nome da cui dipende.",
+    "answer": true,
+    "why": "Per esempio «poetarum gloria»: traducendo si mette l'ordine italiano, «la gloria dei poeti».",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-14",
+    "type": "mc",
+    "q": "Che cosa vuol dire «poetarum gloria»?",
+    "options": [
+      "La gloria del poeta",
+      "La gloria dei poeti",
+      "I poeti della gloria",
+      "La gloria ai poeti"
+    ],
+    "answer": 1,
+    "why": "Poetarum è genitivo plurale (dei poeti) e dipende da gloria.",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-15",
+    "type": "write",
+    "q": "Traduci in italiano: «dominae pecunia».",
+    "answers": [
+      "il denaro della padrona",
+      "il denaro della signora",
+      "denaro della padrona",
+      "denaro della signora"
+    ],
+    "why": "Dominae è genitivo singolare e dipende da pecunia: «il denaro della padrona».",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-16",
+    "type": "write",
+    "q": "Traduci in italiano: «agricolarum filiae».",
+    "answers": [
+      "le figlie dei contadini",
+      "le figlie degli agricoltori",
+      "figlie dei contadini",
+      "figlie degli agricoltori"
+    ],
+    "why": "Agricolarum è genitivo plurale (dei contadini); filiae qui è nominativo plurale.",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-17",
+    "type": "write",
+    "q": "Traduci in italiano: «Romae gloria».",
+    "answers": [
+      "la gloria di Roma",
+      "la fama di Roma",
+      "gloria di Roma",
+      "fama di Roma"
+    ],
+    "why": "Romae è genitivo singolare di Roma: «la gloria di Roma».",
+    "src": "GR.9 · Il genitivo (frase di esercizio)"
+  },
+  {
+    "id": "genitivo-18",
+    "type": "write",
+    "q": "Traduci in italiano: «familiae laetitia».",
+    "answers": [
+      "la gioia della famiglia",
+      "la letizia della famiglia",
+      "gioia della famiglia",
+      "letizia della famiglia"
+    ],
+    "why": "Familiae è genitivo singolare e dipende da laetitia: «la gioia della famiglia».",
+    "src": "GR.9 · Il genitivo (frase di esercizio)"
+  },
+  {
+    "id": "genitivo-19",
+    "type": "write",
+    "q": "Traduci in italiano: «insulae ora».",
+    "answers": [
+      "la costa dell'isola",
+      "la spiaggia dell'isola",
+      "costa dell'isola",
+      "spiaggia dell'isola"
+    ],
+    "why": "Insulae è genitivo singolare; ora qui è il nome «costa», non «hora».",
+    "src": "GR.9 · Il genitivo (frase di esercizio)"
+  },
+  {
+    "id": "genitivo-20",
+    "type": "write",
+    "q": "Scrivi in latino: «la vittoria dei marinai».",
+    "answers": [
+      "nautarum victoria",
+      "victoria nautarum"
+    ],
+    "why": "Dei marinai è genitivo plurale: nautarum. Di solito il genitivo viene prima: nautarum victoria.",
+    "src": "GR.9 · Il genitivo (frase di esercizio)"
+  },
+  {
+    "id": "genitivo-21",
+    "type": "write",
+    "q": "Scrivi in latino: «gli abitanti dell'isola».",
+    "answers": [
+      "insulae incolae",
+      "incolae insulae"
+    ],
+    "why": "Dell'isola è genitivo singolare (insulae); gli abitanti è nominativo plurale (incolae).",
+    "src": "GR.9 · Il genitivo (frase di esercizio)"
+  },
+  {
+    "id": "genitivo-22",
+    "type": "write",
+    "q": "Scrivi in latino: «l'amicizia delle ragazze».",
+    "answers": [
+      "puellarum amicitia",
+      "amicitia puellarum"
+    ],
+    "why": "Delle ragazze è genitivo plurale: puellarum amicitia.",
+    "src": "GR.9 · Il genitivo (frase di esercizio)"
+  },
+  {
+    "id": "genitivo-23",
+    "type": "write",
+    "q": "Scrivi in latino: «la via del bosco».",
+    "answers": [
+      "silvae via",
+      "via silvae"
+    ],
+    "why": "Del bosco è genitivo singolare di silva: silvae via.",
+    "src": "GR.9 · Il genitivo (frase di esercizio)"
+  },
+  {
+    "id": "genitivo-24",
+    "type": "match",
+    "q": "In «Agricolae filia rosas legit», abbina ogni parola alla sua funzione logica.",
+    "pairs": [
+      [
+        "filia",
+        "Soggetto"
+      ],
+      [
+        "agricolae",
+        "Complemento di specificazione"
+      ],
+      [
+        "legit",
+        "Predicato verbale"
+      ],
+      [
+        "rosas",
+        "Complemento oggetto"
+      ]
+    ],
+    "why": "Filia è il soggetto e con agricolae (genitivo) forma il gruppo logico del soggetto; rosas è all'accusativo.",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-25",
+    "type": "order",
+    "q": "Metti le parole di «Agricolae filia rosas legit» nell'ordine della frase italiana «La figlia del contadino coglie le rose», dalla prima all'ultima.",
+    "items": [
+      "filia",
+      "agricolae",
+      "legit",
+      "rosas"
+    ],
+    "why": "In italiano: soggetto (filia) con la sua specificazione (agricolae), poi predicato (legit) e complemento oggetto (rosas).",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-26",
+    "type": "tf",
+    "q": "In «Agricolae filia rosas legit» il verbo «legit» vuol dire «coglie».",
+    "answer": true,
+    "why": "In queste frasi lego vuol dire cogliere, oltre a leggere: «la figlia del contadino coglie le rose».",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-27",
+    "type": "write",
+    "q": "Traduci in italiano: «Agricolarum filiae rosas legunt».",
+    "answers": [
+      "Le figlie dei contadini colgono le rose",
+      "Le figlie degli agricoltori colgono le rose"
+    ],
+    "why": "Agricolarum (genitivo plurale) dipende da filiae, il soggetto; rosas è il complemento oggetto.",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-28",
+    "type": "write",
+    "q": "Scrivi in latino: «La figlia del contadino coglie le rose».",
+    "answers": [
+      "Agricolae filia rosas legit",
+      "Agricolae filia legit rosas",
+      "Agricolae rosas filia legit",
+      "Agricolae rosas legit filia",
+      "Agricolae legit filia rosas",
+      "Agricolae legit rosas filia",
+      "Filia agricolae rosas legit",
+      "Filia agricolae legit rosas",
+      "Filia rosas agricolae legit",
+      "Filia rosas legit agricolae",
+      "Filia legit agricolae rosas",
+      "Filia legit rosas agricolae",
+      "Rosas agricolae filia legit",
+      "Rosas agricolae legit filia",
+      "Rosas filia agricolae legit",
+      "Rosas filia legit agricolae",
+      "Rosas legit agricolae filia",
+      "Rosas legit filia agricolae",
+      "Legit agricolae filia rosas",
+      "Legit agricolae rosas filia",
+      "Legit filia agricolae rosas",
+      "Legit filia rosas agricolae",
+      "Legit rosas agricolae filia",
+      "Legit rosas filia agricolae"
+    ],
+    "why": "Del contadino è genitivo singolare (agricolae), la figlia è il soggetto (filia), le rose l'oggetto (rosas).",
+    "src": "GR.9 · Il genitivo"
+  },
+  {
+    "id": "genitivo-29",
+    "type": "write",
+    "q": "Traduci in italiano: «Poeta nautarum victoriam laudat».",
+    "answers": [
+      "Il poeta loda la vittoria dei marinai",
+      "Il poeta loda la vittoria dei navigatori"
+    ],
+    "why": "Nautarum è genitivo plurale e dipende da victoriam, il complemento oggetto.",
+    "src": "GR.9 · Il genitivo (frase di esercizio)"
+  },
+  {
+    "id": "genitivo-30",
+    "type": "write",
+    "q": "Scrivi in latino: «La serva della padrona ha l'acqua».",
+    "answers": [
+      "Dominae ancilla aquam habet",
+      "Dominae ancilla habet aquam",
+      "Dominae aquam ancilla habet",
+      "Dominae aquam habet ancilla",
+      "Dominae habet ancilla aquam",
+      "Dominae habet aquam ancilla",
+      "Ancilla dominae aquam habet",
+      "Ancilla dominae habet aquam",
+      "Ancilla aquam dominae habet",
+      "Ancilla aquam habet dominae",
+      "Ancilla habet dominae aquam",
+      "Ancilla habet aquam dominae",
+      "Aquam dominae ancilla habet",
+      "Aquam dominae habet ancilla",
+      "Aquam ancilla dominae habet",
+      "Aquam ancilla habet dominae",
+      "Aquam habet dominae ancilla",
+      "Aquam habet ancilla dominae",
+      "Habet dominae ancilla aquam",
+      "Habet dominae aquam ancilla",
+      "Habet ancilla dominae aquam",
+      "Habet ancilla aquam dominae",
+      "Habet aquam dominae ancilla",
+      "Habet aquam ancilla dominae"
+    ],
+    "why": "Della padrona è genitivo (dominae) e dipende dal soggetto ancilla; l'acqua è l'oggetto (aquam).",
+    "src": "GR.9 · Il genitivo (frase di esercizio)"
+  },
+  {
+    "id": "genitivo-31",
+    "type": "write",
+    "q": "Completa con la parola latina che manca: «___ filia epistulam scribit» (La figlia della maestra scrive la lettera).",
+    "answers": [
+      "magistrae"
+    ],
+    "why": "Della maestra è genitivo singolare: magistrae.",
+    "src": "GR.9 · Il genitivo (frase di esercizio)"
+  },
+  {
+    "id": "genitivo-32",
+    "type": "write",
+    "q": "Completa con la parola latina che manca: «Nauta insulae ___ videt» (Il marinaio vede la costa dell'isola).",
+    "answers": [
+      "oram"
+    ],
+    "why": "La costa è il complemento oggetto: accusativo di ora, cioè oram.",
+    "src": "GR.9 · Il genitivo (frase di esercizio)"
+  },
+  {
+    "id": "genitivo-33",
+    "type": "mc",
+    "q": "In «Insulae incolae deam laudant» (Gli abitanti dell'isola lodano la dea), quale parola è al genitivo?",
+    "options": [
+      "Insulae",
+      "Incolae",
+      "Deam",
+      "Laudant"
+    ],
+    "answer": 0,
+    "why": "Insulae (dell'isola) è genitivo singolare; incolae finisce anche in -ae ma è nominativo plurale, il soggetto.",
+    "src": "GR.9 · Il genitivo (frase di esercizio)"
+  }
+]

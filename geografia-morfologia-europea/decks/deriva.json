@@ -1,0 +1,314 @@
+[
+  {
+    "id": "deriva-01",
+    "type": "tf",
+    "q": "Osservando un planisfero, le coste orientali del Sudamerica sembrano combaciare con quelle occidentali dell'Africa.",
+    "answer": true,
+    "why": "Sì: è come se i due continenti fossero pezzi dello stesso puzzle.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-02",
+    "type": "mc",
+    "q": "Le coste orientali del Sudamerica sembrano combaciare con quelle di quale continente?",
+    "options": [
+      "Africa",
+      "Antartide",
+      "Nordamerica"
+    ],
+    "answer": 0,
+    "why": "Le coste orientali del Sudamerica combaciano con quelle occidentali dell'Africa.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-03",
+    "type": "write",
+    "q": "Quale scienziato enunciò la teoria della deriva dei continenti? Scrivi il cognome.",
+    "answers": [
+      "Wegener",
+      "Alfred Wegener"
+    ],
+    "why": "Fu Alfred Wegener, all'inizio del ventesimo secolo.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-04",
+    "type": "mc",
+    "q": "Quando Alfred Wegener enunciò la teoria della deriva dei continenti?",
+    "options": [
+      "Nel XIII secolo",
+      "All'inizio del ventesimo secolo",
+      "Negli anni '60 del Novecento"
+    ],
+    "answer": 1,
+    "why": "Wegener presentò la sua teoria all'inizio del Novecento.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-05",
+    "type": "mc",
+    "q": "Secondo Wegener, com'erano all'inizio le terre emerse?",
+    "options": [
+      "Divise in due continenti",
+      "Già disposte come oggi",
+      "Riunite in un unico grande blocco"
+    ],
+    "answer": 2,
+    "why": "Tutte le terre formavano un solo blocco, la Pangea.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-06",
+    "type": "write",
+    "q": "Come si chiama l'unico grande blocco di terre emerse di cui parlava Wegener? Scrivi il nome.",
+    "answers": [
+      "Pangea"
+    ],
+    "why": "Il supercontinente si chiama Pangea.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-07",
+    "type": "mc",
+    "q": "Che cosa significa «Pangea» in greco?",
+    "options": [
+      "«Terra prosciugata»",
+      "«Tutte le terre»",
+      "«Immenso puzzle»"
+    ],
+    "answer": 1,
+    "why": "Pangea vuol dire «tutte le terre».",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-08",
+    "type": "tf",
+    "q": "La Pangea era circondata da un immenso oceano.",
+    "answer": true,
+    "why": "Sì: il grande blocco di terre era circondato da un unico oceano.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-09",
+    "type": "mc",
+    "q": "Qual è l'età geologica della Terra?",
+    "options": [
+      "Circa 200 milioni di anni",
+      "Circa 340 milioni di anni",
+      "Circa 4650 milioni di anni"
+    ],
+    "answer": 2,
+    "why": "La Terra ha circa 4650 milioni di anni.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-10",
+    "type": "write",
+    "q": "Quanti milioni di anni ha circa la Terra? Scrivi il numero.",
+    "answers": [
+      "4650",
+      "4 650"
+    ],
+    "why": "L'età geologica della Terra è di circa 4650 milioni di anni.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-11",
+    "type": "mc",
+    "q": "Quando si sarebbe frammentata la Pangea?",
+    "options": [
+      "Circa 200 milioni di anni fa",
+      "Circa 4650 milioni di anni fa",
+      "All'inizio del ventesimo secolo"
+    ],
+    "answer": 0,
+    "why": "La Pangea si è spezzata circa 200 milioni di anni fa.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-12",
+    "type": "write",
+    "q": "Circa quanti milioni di anni fa la Pangea si è frammentata? Scrivi il numero.",
+    "answers": [
+      "200"
+    ],
+    "why": "Circa 200 milioni di anni fa la Pangea si è divisa in due continenti.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-13",
+    "type": "mc",
+    "q": "In quali due grandi continenti si divise la Pangea?",
+    "options": [
+      "Laurasia e Gondwana",
+      "Africa e Sudamerica",
+      "Laurasia e Pangea",
+      "Eurasia e Africa"
+    ],
+    "answer": 0,
+    "why": "Dalla Pangea nacquero Laurasia e Gondwana.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-14",
+    "type": "write",
+    "q": "La Pangea si divise in Laurasia e in quale altro continente? Scrivi il nome.",
+    "answers": [
+      "Gondwana"
+    ],
+    "why": "I due continenti nati dalla Pangea sono Laurasia e Gondwana.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-15",
+    "type": "tf",
+    "q": "Laurasia e Gondwana sono rimasti fermi uno accanto all'altro fino a oggi.",
+    "answer": false,
+    "why": "No: hanno cominciato ad allontanarsi e poi si sono spezzati a loro volta.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-16",
+    "type": "order",
+    "q": "Metti in ordine questi momenti della storia della Terra, dal più antico al più recente.",
+    "items": [
+      "Nascita della Terra",
+      "Pangea",
+      "Laurasia e Gondwana",
+      "Continenti attuali"
+    ],
+    "why": "La Terra nasce circa 4650 milioni di anni fa; la Pangea si divide circa 200 milioni di anni fa in Laurasia e Gondwana, che poi si spezzano nei continenti di oggi.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-17",
+    "type": "mc",
+    "q": "Quando John Wilson formulò la teoria della tettonica a placche?",
+    "options": [
+      "All'inizio del ventesimo secolo",
+      "Negli anni '60 del Novecento",
+      "Circa 200 milioni di anni fa"
+    ],
+    "answer": 1,
+    "why": "Wilson formulò la sua teoria negli anni '60 del Novecento.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-18",
+    "type": "mc",
+    "q": "Che cosa scoprì John Wilson?",
+    "options": [
+      "Le ragioni dei movimenti dei continenti",
+      "L'età geologica della Terra",
+      "Che le terre erano riunite nella Pangea"
+    ],
+    "answer": 0,
+    "why": "Wilson capì perché i continenti si muovono e formulò la teoria della tettonica a placche.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-19",
+    "type": "write",
+    "q": "Quale teoria formulò John Wilson? Scrivi il nome della teoria (tettonica a …).",
+    "answers": [
+      "tettonica a placche",
+      "la tettonica a placche",
+      "tettonica a zolle",
+      "tettonica delle placche",
+      "tettonica delle zolle"
+    ],
+    "why": "Wilson formulò la teoria della tettonica a placche, o a zolle.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-20",
+    "type": "write",
+    "q": "Quale scienziato formulò la teoria della tettonica a placche? Scrivi il cognome.",
+    "answers": [
+      "Wilson",
+      "John Wilson"
+    ],
+    "why": "Fu John Wilson, negli anni '60 del Novecento.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-21",
+    "type": "match",
+    "q": "Abbina ogni avvenimento al suo periodo.",
+    "pairs": [
+      [
+        "La Terra si forma",
+        "Circa 4650 milioni di anni fa"
+      ],
+      [
+        "La Pangea si frammenta",
+        "Circa 200 milioni di anni fa"
+      ],
+      [
+        "Wegener enuncia la deriva dei continenti",
+        "Inizio del ventesimo secolo"
+      ],
+      [
+        "Wilson formula la tettonica a placche",
+        "Anni '60 del Novecento"
+      ]
+    ],
+    "why": "Due date riguardano la Terra (4650 e 200 milioni di anni fa), due gli scienziati (inizio Novecento e anni '60).",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-22",
+    "type": "tf",
+    "q": "La teoria della tettonica a placche è detta anche teoria della tettonica a zolle.",
+    "answer": true,
+    "why": "Sì: placca e zolla sono la stessa cosa.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-23",
+    "type": "mc",
+    "q": "Come descrive la superficie terrestre la teoria della tettonica a placche?",
+    "options": [
+      "Come un unico grande blocco circondato dall'oceano",
+      "Come un immenso puzzle di placche sempre in movimento",
+      "Come una crosta tutta d'un pezzo e immobile"
+    ],
+    "answer": 1,
+    "why": "La superficie è un puzzle di tante placche incastrate e sempre in movimento.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-24",
+    "type": "mc",
+    "q": "Sopra che cosa scivolano le placche?",
+    "options": [
+      "Sul nucleo",
+      "Sull'oceano",
+      "Sul magma"
+    ],
+    "answer": 2,
+    "why": "Le placche scivolano sopra il magma fluido dell'interno della Terra.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-25",
+    "type": "tf",
+    "q": "Spostandosi, le placche causano fra l'altro terremoti e vulcani.",
+    "answer": true,
+    "why": "Sì, e formano anche gigantesche catene montuose.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  },
+  {
+    "id": "deriva-26",
+    "type": "mc",
+    "q": "Che cosa formano le placche spostandosi, oltre a causare terremoti e vulcani?",
+    "options": [
+      "Gigantesche catene montuose",
+      "Laghi d'acqua dolce",
+      "Baie poco profonde"
+    ],
+    "answer": 0,
+    "why": "Il movimento delle placche forma anche gigantesche catene montuose.",
+    "src": "Scheda 9 · La deriva dei continenti"
+  }
+]

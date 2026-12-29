@@ -1,0 +1,324 @@
+[
+  {
+    "id": "nomi-01",
+    "type": "write",
+    "q": "Traduci in italiano: «gloria».",
+    "answers": [
+      "gloria",
+      "fama"
+    ],
+    "why": "«Gloria, ae» significa gloria, fama.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-02",
+    "type": "write",
+    "q": "Traduci in italiano: «hora».",
+    "answers": [
+      "ora"
+    ],
+    "why": "«Hora, ae» significa ora, quella dell'orologio. Non confonderla con «ora, ae», la spiaggia.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-03",
+    "type": "write",
+    "q": "Traduci in italiano: «ianua».",
+    "answers": [
+      "porta"
+    ],
+    "why": "«Ianua, ae» significa porta.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-04",
+    "type": "write",
+    "q": "Traduci in italiano: «incola».",
+    "answers": [
+      "abitante"
+    ],
+    "why": "«Incola, ae» significa abitante; è l'unico maschile della lista.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-05",
+    "type": "write",
+    "q": "Traduci in italiano: «laetitia».",
+    "answers": [
+      "letizia",
+      "gioia"
+    ],
+    "why": "«Laetitia, ae» significa letizia, gioia.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-06",
+    "type": "write",
+    "q": "Traduci in italiano: «ora» (il nome della 1ª declinazione, non l'ora dell'orologio).",
+    "answers": [
+      "spiaggia",
+      "costa"
+    ],
+    "why": "«Ora, ae» significa spiaggia, costa. L'ora dell'orologio è «hora».",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-07",
+    "type": "write",
+    "q": "Traduci in italiano: «via».",
+    "answers": [
+      "via",
+      "strada"
+    ],
+    "why": "«Via, ae» significa via, strada.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-08",
+    "type": "write",
+    "q": "Traduci in italiano: «familia».",
+    "answers": [
+      "famiglia"
+    ],
+    "why": "«Familia, ae» significa famiglia.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-09",
+    "type": "write",
+    "q": "Scrivi in latino (nominativo singolare): «porta».",
+    "answers": [
+      "ianua"
+    ],
+    "why": "«Porta» in latino si dice «ianua».",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-10",
+    "type": "write",
+    "q": "Scrivi in latino (nominativo singolare): «abitante».",
+    "answers": [
+      "incola"
+    ],
+    "why": "«Abitante» in latino si dice «incola», un nome maschile.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-11",
+    "type": "write",
+    "q": "Scrivi in latino (nominativo singolare): «spiaggia».",
+    "answers": [
+      "ora"
+    ],
+    "why": "«Spiaggia, costa» in latino si dice «ora», senza h.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-12",
+    "type": "write",
+    "q": "Scrivi in latino (nominativo singolare): «ora», quella dell'orologio.",
+    "answers": [
+      "hora"
+    ],
+    "why": "L'ora dell'orologio è «hora», con la h; «ora» senza h è la spiaggia.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-13",
+    "type": "write",
+    "q": "Scrivi in latino (nominativo singolare): «figlia».",
+    "answers": [
+      "filia"
+    ],
+    "why": "«Figlia» in latino si dice «filia».",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-14",
+    "type": "write",
+    "q": "Scrivi in latino (nominativo singolare): «acqua».",
+    "answers": [
+      "aqua"
+    ],
+    "why": "«Acqua» in latino si dice «aqua», senza c.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-15",
+    "type": "write",
+    "q": "Scrivi in latino (nominativo singolare): «vittoria».",
+    "answers": [
+      "victoria"
+    ],
+    "why": "«Vittoria» in latino si dice «victoria».",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-16",
+    "type": "write",
+    "q": "Scrivi in latino (nominativo singolare): «amicizia».",
+    "answers": [
+      "amicitia"
+    ],
+    "why": "«Amicizia» in latino si dice «amicitia».",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-17",
+    "type": "write",
+    "q": "Scrivi in latino (nominativo singolare): «maestra».",
+    "answers": [
+      "magistra"
+    ],
+    "why": "«Maestra» in latino si dice «magistra».",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-18",
+    "type": "write",
+    "q": "Scrivi in latino (nominativo singolare): «gioia».",
+    "answers": [
+      "laetitia"
+    ],
+    "why": "«Gioia, letizia» in latino si dice «laetitia».",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-19",
+    "type": "mc",
+    "q": "Qual è l'unico nome maschile di questa lista?",
+    "options": [
+      "incola",
+      "ianua",
+      "familia",
+      "magistra"
+    ],
+    "answer": 0,
+    "why": "«Incola» (abitante) è maschile, anche se finisce in -a. Gli altri nomi della lista sono femminili.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-20",
+    "type": "tf",
+    "q": "«Incola» è un nome femminile, perché finisce in -a.",
+    "answer": false,
+    "why": "«Incola» finisce in -a ma è maschile: è l'unico maschile della lista.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-21",
+    "type": "tf",
+    "q": "«Hora» e «ora» significano la stessa cosa.",
+    "answer": false,
+    "why": "«Hora» è l'ora dell'orologio, «ora» è la spiaggia, la costa.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-22",
+    "type": "tf",
+    "q": "«Gloria» può significare anche «fama».",
+    "answer": true,
+    "why": "«Gloria, ae» significa gloria, fama.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-23",
+    "type": "mc",
+    "q": "Che cosa significa «ora, ae»?",
+    "options": [
+      "ora (dell'orologio)",
+      "spiaggia, costa",
+      "porta",
+      "strada"
+    ],
+    "answer": 1,
+    "why": "«Ora, ae» è la spiaggia, la costa. L'ora dell'orologio è «hora».",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-24",
+    "type": "mc",
+    "q": "Che cosa significa «laetitia»?",
+    "options": [
+      "gloria, fama",
+      "amicizia",
+      "letizia, gioia",
+      "vittoria"
+    ],
+    "answer": 2,
+    "why": "«Laetitia, ae» significa letizia, gioia.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-25",
+    "type": "mc",
+    "q": "Che cosa significa «anima»?",
+    "options": [
+      "anima",
+      "acqua",
+      "famiglia",
+      "porta"
+    ],
+    "answer": 0,
+    "why": "«Anima, ae» significa anima.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-26",
+    "type": "match",
+    "q": "Abbina ogni nome latino al suo significato.",
+    "pairs": [
+      [
+        "amicitia",
+        "amicizia"
+      ],
+      [
+        "familia",
+        "famiglia"
+      ],
+      [
+        "filia",
+        "figlia"
+      ],
+      [
+        "magistra",
+        "maestra"
+      ],
+      [
+        "victoria",
+        "vittoria"
+      ]
+    ],
+    "why": "Amicitia = amicizia, familia = famiglia, filia = figlia, magistra = maestra, victoria = vittoria.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  },
+  {
+    "id": "nomi-27",
+    "type": "match",
+    "q": "Abbina ogni nome latino al suo significato.",
+    "pairs": [
+      [
+        "hora",
+        "ora (dell'orologio)"
+      ],
+      [
+        "ora",
+        "spiaggia, costa"
+      ],
+      [
+        "ianua",
+        "porta"
+      ],
+      [
+        "incola",
+        "abitante"
+      ],
+      [
+        "via",
+        "via, strada"
+      ]
+    ],
+    "why": "Hora = l'ora dell'orologio, ora = spiaggia, costa, ianua = porta, incola = abitante, via = via, strada.",
+    "src": "VOC.4 · Altri nomi della 1ª declinazione"
+  }
+]

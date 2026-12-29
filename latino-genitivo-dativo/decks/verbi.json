@@ -1,0 +1,364 @@
+[
+  {
+    "id": "verbi-01",
+    "type": "write",
+    "q": "Che cosa significa «imperare»? Scrivi un significato all'infinito.",
+    "answers": [
+      "comandare",
+      "ordinare"
+    ],
+    "why": "Impero, as, are 1 significa comandare, ordinare.",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-02",
+    "type": "write",
+    "q": "Che cosa significa «praebēre»? Scrivi un significato all'infinito.",
+    "answers": [
+      "offrire",
+      "mostrare",
+      "porgere"
+    ],
+    "why": "Praebeo, es, ēre 2 significa offrire, mostrare, porgere.",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-03",
+    "type": "write",
+    "q": "Che cosa significa «placēre»? Scrivi un significato all'infinito.",
+    "answers": [
+      "piacere",
+      "essere gradito"
+    ],
+    "why": "Placeo, es, ēre 2 significa piacere, essere gradito.",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-04",
+    "type": "write",
+    "q": "Che cosa significa «parēre»? Scrivi un significato all'infinito.",
+    "answers": [
+      "obbedire",
+      "sottostare"
+    ],
+    "why": "Pareo, es, ēre 2 significa obbedire, sottostare.",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-05",
+    "type": "write",
+    "q": "Che cosa significa «mittĕre»? Scrivi un significato all'infinito.",
+    "answers": [
+      "mandare",
+      "inviare"
+    ],
+    "why": "Mitto, is, ĕre 3 significa mandare, inviare.",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-06",
+    "type": "write",
+    "q": "Che cosa significa «narrare»? Scrivi un significato all'infinito.",
+    "answers": [
+      "narrare",
+      "raccontare"
+    ],
+    "why": "Narro, as, are 1 significa narrare, raccontare.",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-07",
+    "type": "write",
+    "q": "Che cosa significa «oboedire»? Scrivi il significato all'infinito.",
+    "answers": [
+      "obbedire"
+    ],
+    "why": "Oboedio, is, ire 4 significa obbedire.",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-08",
+    "type": "write",
+    "q": "Scrivi la prima forma del paradigma (1ª persona singolare dell'indicativo presente) del verbo che significa «rispondere».",
+    "answers": [
+      "respondeo"
+    ],
+    "why": "«Rispondere» è respondeo, es, ēre 2: la prima forma è «respondeo».",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-09",
+    "type": "write",
+    "q": "Scrivi la prima forma del paradigma (1ª persona singolare dell'indicativo presente) del verbo che significa «scrivere».",
+    "answers": [
+      "scribo"
+    ],
+    "why": "«Scrivere» è scribo, is, ĕre 3: la prima forma è «scribo».",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-10",
+    "type": "write",
+    "q": "Scrivi la prima forma del paradigma (1ª persona singolare dell'indicativo presente) del verbo che significa «donare».",
+    "answers": [
+      "dono"
+    ],
+    "why": "«Donare» è dono, as, are 1: la prima forma è «dono».",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-11",
+    "type": "write",
+    "q": "Scrivi la prima forma del paradigma (1ª persona singolare dell'indicativo presente) del verbo che significa «dare».",
+    "answers": [
+      "do"
+    ],
+    "why": "«Dare» è do, das, are 1: la prima forma è «do».",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-12",
+    "type": "write",
+    "q": "Scrivi la prima forma del paradigma (1ª persona singolare dell'indicativo presente) del verbo che significa «comandare, ordinare».",
+    "answers": [
+      "impero"
+    ],
+    "why": "«Comandare, ordinare» è impero, as, are 1: la prima forma è «impero».",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-13",
+    "type": "write",
+    "q": "Scrivi la prima forma del paradigma (1ª persona singolare dell'indicativo presente) del verbo che significa «offrire, porgere».",
+    "answers": [
+      "praebeo"
+    ],
+    "why": "«Offrire, mostrare, porgere» è praebeo, es, ēre 2: la prima forma è «praebeo».",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-14",
+    "type": "write",
+    "q": "Scrivi la prima forma del paradigma (1ª persona singolare dell'indicativo presente) di un verbo che significa «obbedire» (ce ne sono due, va bene uno qualsiasi).",
+    "answers": [
+      "pareo",
+      "oboedio"
+    ],
+    "why": "«Obbedire» si dice pareo, es, ēre 2 oppure oboedio, is, ire 4.",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-15",
+    "type": "write",
+    "q": "Scrivi la prima forma del paradigma (1ª persona singolare dell'indicativo presente) del verbo che significa «mandare, inviare».",
+    "answers": [
+      "mitto"
+    ],
+    "why": "«Mandare, inviare» è mitto, is, ĕre 3: la prima forma è «mitto».",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-16",
+    "type": "write",
+    "q": "Scrivi l'infinito latino del verbo «respondeo».",
+    "answers": [
+      "respondēre"
+    ],
+    "why": "Respondeo, es, ēre 2: l'infinito è «respondēre».",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-17",
+    "type": "write",
+    "q": "Scrivi l'infinito latino del verbo «scribo».",
+    "answers": [
+      "scribĕre"
+    ],
+    "why": "Scribo, is, ĕre 3: l'infinito è «scribĕre».",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-18",
+    "type": "write",
+    "q": "Scrivi l'infinito latino del verbo «oboedio».",
+    "answers": [
+      "oboedire"
+    ],
+    "why": "Oboedio, is, ire 4: l'infinito è «oboedire».",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-19",
+    "type": "mc",
+    "q": "A quale coniugazione appartiene «oboedio, is, ire»?",
+    "options": [
+      "1ª",
+      "2ª",
+      "3ª",
+      "4ª"
+    ],
+    "answer": 3,
+    "why": "Oboedio, is, ire è della 4ª coniugazione: l'infinito finisce in -ire.",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-20",
+    "type": "mc",
+    "q": "A quale coniugazione appartiene «pareo, es, ēre»?",
+    "options": [
+      "1ª",
+      "2ª",
+      "3ª",
+      "4ª"
+    ],
+    "answer": 1,
+    "why": "Pareo, es, ēre è della 2ª coniugazione: l'infinito finisce in -ēre (e lunga).",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-21",
+    "type": "mc",
+    "q": "A quale coniugazione appartiene «mitto, is, ĕre»?",
+    "options": [
+      "1ª",
+      "2ª",
+      "3ª",
+      "4ª"
+    ],
+    "answer": 2,
+    "why": "Mitto, is, ĕre è della 3ª coniugazione: l'infinito finisce in -ĕre (e breve).",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-22",
+    "type": "mc",
+    "q": "Quali due verbi della lista significano «obbedire»?",
+    "options": [
+      "pareo e oboedio",
+      "placeo e praebeo",
+      "pareo e placeo",
+      "impero e oboedio"
+    ],
+    "answer": 0,
+    "why": "Pareo (2ª) e oboedio (4ª) significano entrambi obbedire. Impero invece significa comandare.",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-23",
+    "type": "tf",
+    "q": "«Pareo» e «oboedio» sono della stessa coniugazione.",
+    "answer": false,
+    "why": "Significano entrambi obbedire, ma pareo è della 2ª coniugazione e oboedio della 4ª.",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-24",
+    "type": "tf",
+    "q": "«Impero» significa obbedire.",
+    "answer": false,
+    "why": "«Impero» significa comandare, ordinare. Obbedire si dice pareo oppure oboedio.",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-25",
+    "type": "tf",
+    "q": "«Mitto» e «scribo» sono della 3ª coniugazione.",
+    "answer": true,
+    "why": "Mitto, is, ĕre e scribo, is, ĕre sono della 3ª: l'infinito finisce in -ĕre (e breve).",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-26",
+    "type": "mc",
+    "q": "Quale verbo significa «piacere, essere gradito»?",
+    "options": [
+      "pareo",
+      "placeo",
+      "praebeo",
+      "impero"
+    ],
+    "answer": 1,
+    "why": "Placeo, es, ēre significa piacere, essere gradito. Pareo è obbedire, praebeo offrire, impero comandare.",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-27",
+    "type": "mc",
+    "q": "Come finisce l'infinito di «narro, as»?",
+    "options": [
+      "-are",
+      "-ēre",
+      "-ĕre",
+      "-ire"
+    ],
+    "answer": 0,
+    "why": "Narro, as, are è della 1ª coniugazione: l'infinito è narrare.",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-28",
+    "type": "match",
+    "q": "Abbina ogni verbo alla sua coniugazione.",
+    "pairs": [
+      [
+        "dono",
+        "1ª"
+      ],
+      [
+        "placeo",
+        "2ª"
+      ],
+      [
+        "mitto",
+        "3ª"
+      ],
+      [
+        "oboedio",
+        "4ª"
+      ]
+    ],
+    "why": "Dono, as, are è della 1ª, placeo, es, ēre della 2ª, mitto, is, ĕre della 3ª e oboedio, is, ire della 4ª.",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-29",
+    "type": "match",
+    "q": "Abbina ogni verbo al suo significato.",
+    "pairs": [
+      [
+        "do",
+        "dare"
+      ],
+      [
+        "narro",
+        "raccontare"
+      ],
+      [
+        "mitto",
+        "inviare"
+      ],
+      [
+        "praebeo",
+        "porgere"
+      ],
+      [
+        "respondeo",
+        "rispondere"
+      ]
+    ],
+    "why": "Do = dare, narro = narrare, raccontare, mitto = mandare, inviare, praebeo = offrire, porgere, respondeo = rispondere.",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  },
+  {
+    "id": "verbi-30",
+    "type": "order",
+    "q": "Metti in ordine le tre forme del paradigma di «praebeo» che si studiano ora, dalla prima all'ultima.",
+    "items": [
+      "praebeo",
+      "praebes",
+      "praebēre"
+    ],
+    "why": "Le forme studiate si danno in quest'ordine: praebeo, praebes, praebēre, e poi il numero della coniugazione (2).",
+    "src": "VOC.5 · Verbi che possono reggere un dativo"
+  }
+]

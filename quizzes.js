@@ -37,6 +37,22 @@ window.QUIZZES = [
   "title": "Latino: primi passi",
   "subtitle": "3ª media · Nomi della 1ª declinazione, paradigmi, indicativo presente e prime traduzioni",
   "decks": 5,
-  "questions": 146
+  "questions": 150
+ },
+ {
+  "id": "latino-genitivo-dativo",
+  "path": "latino-genitivo-dativo/",
+  "title": "Latino: genitivo e dativo",
+  "subtitle": "3ª media · Avverbi e congiunzioni, altri nomi, verbi con il dativo, genitivo e dativo della 1ª declinazione",
+  "decks": 5,
+  "questions": 158
+ },
+ {
+  "id": "geografia-morfologia-europea",
+  "path": "geografia-morfologia-europea/",
+  "title": "Geografia: la morfologia europea",
+  "subtitle": "3ª media · Rilievo d'Europa, polder olandesi, deriva dei continenti e tettonica a placche",
+  "decks": 4,
+  "questions": 107
  }
 ];

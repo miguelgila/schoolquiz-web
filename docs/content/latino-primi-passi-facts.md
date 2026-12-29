@@ -12,8 +12,8 @@ da scrivere il quiz non chiede di scriverle: «laudamus» vale come «laudāmus�
 
 ## VOC.1 · Nomi della 1ª declinazione
 
-Ogni nome è dato come nominativo, genitivo, genere. Il genitivo **non si
-studia ancora**: il quiz non lo chiede.
+Tutti i nomi di questa lista hanno il genitivo singolare in **-ae**. Ogni nome
+è dato come nominativo, genitivo, genere.
 
 | Latino | Genere | Significato |
 |---|---|---|

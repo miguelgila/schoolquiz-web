@@ -9,7 +9,9 @@ A static hub of school-revision quizzes in Italian, hosted at [schoolquiz.giar.d
 | Storia: Medioevo ed esplorazioni | `storia-medioevo-esplorazioni/` | 5: Città e mercanti, Passi alpini e commerci, Nascita della Confederazione, Età moderna e Rinascimento, Esplorazioni e conquiste | 168 |
 | Storia: il mondo diventa uno e la Riforma | `storia-mondo-riforma/` | 5: Il crollo delle Americhe, Lo scambio colombiano, La tratta e i diritti, Basilea e la stampa, Lutero | 150 |
 | Contesto Socioeconomico 2026 | `contesto-socioeconomico-2026/` | 5: Settori economici, I tre pilastri, Lavoro, turismo e commercio, Società e innovazione, Ambiente e politica | 168 |
-| Latino: primi passi | `latino-primi-passi/` | 5: Nomi, Verbi e paradigmi, Indicativo presente, Traduciamo, Traduci tu | 146 |
+| Latino: primi passi | `latino-primi-passi/` | 5: Nomi, Verbi e paradigmi, Indicativo presente, Traduciamo, Traduci tu | 150 |
+| Latino: genitivo e dativo | `latino-genitivo-dativo/` | 5: Avverbi e congiunzioni, Altri nomi, Verbi con il dativo, Genitivo, Dativo | 158 |
+| Geografia: la morfologia europea | `geografia-morfologia-europea/` | 4: Il rilievo d'Europa, I polder, La deriva dei continenti, Placche e montagne | 107 |
 | Scienze: le ossa | `scienze-ossa/` | 2 boards: Scheletro (19 slots), Cranio (7 slots) | 26 |
 
 Every question quiz also has a **Tutto** deck that mixes all its decks, with an equal share from each. *Scienze: le ossa* is a labelling quiz (see below), with no **Tutto**.
@@ -125,6 +127,10 @@ Le domande sono scritte a partire dalle schede di classe basate su *La Svizzera 
 I nomi di *Scienze: le ossa* vengono dalla scheda di classe; i disegni sono di Wikimedia Commons, in pubblico dominio ([scheletro](https://commons.wikimedia.org/wiki/File:Human_skeleton_front_-_no_labels.svg), [cranio](https://commons.wikimedia.org/wiki/File:Human_skull_side_simplified_(bones).svg)), ritagliati e senza le scritte inglesi.
 
 Le domande di *Latino: primi passi* sono scritte a partire dalle schede di vocabolario e di grammatica e dagli esercizi dello studente; le frasi da tradurre sono costruite con i soli nomi e verbi delle schede.
+
+Le domande di *Latino: genitivo e dativo* sono scritte a partire dalle schede di vocabolario e di grammatica; le frasi da tradurre non prese dalle schede sono costruite con i soli nomi e verbi studiati.
+
+Le domande di *Geografia: la morfologia europea* sono scritte a partire dagli appunti dello studente e dalle schede di classe sui polder e sulla deriva dei continenti; nessuna cartina o immagine delle schede è riprodotta.
 
 Le domande di *Contesto Socioeconomico 2026* sono scritte a partire da appunti di studio sul contesto socioeconomico svizzero e ticinese; nessun testo originale è riprodotto.
 

@@ -1,0 +1,390 @@
+[
+  {
+    "id": "placche-01",
+    "type": "mc",
+    "q": "In quale parte dell'Europa si concentra la maggior parte delle catene montuose?",
+    "options": [
+      "Al nord",
+      "Al sud",
+      "Al centro e a est"
+    ],
+    "answer": 1,
+    "why": "Quasi tutte le catene montuose europee sono nella parte sud del continente.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-02",
+    "type": "mc",
+    "q": "Che cosa studia la tettonica?",
+    "options": [
+      "Le profondità dei mari",
+      "I movimenti della crosta terrestre",
+      "Le pianure e le colline"
+    ],
+    "answer": 1,
+    "why": "La tettonica è la scienza dei movimenti della crosta terrestre.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-03",
+    "type": "write",
+    "q": "Come si chiama la scienza che studia i movimenti della crosta terrestre? Scrivi il nome.",
+    "answers": [
+      "tettonica",
+      "la tettonica"
+    ],
+    "why": "È la tettonica.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-04",
+    "type": "tf",
+    "q": "Zolla e placca sono due nomi della stessa cosa.",
+    "answer": true,
+    "why": "Sì: zolla e placca indicano un immenso pezzo di crosta.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-05",
+    "type": "mc",
+    "q": "Di che cosa è fatta una placca terrestre?",
+    "options": [
+      "Di roccia solida",
+      "Di roccia fusa",
+      "Di acqua calda"
+    ],
+    "answer": 0,
+    "why": "La placca è crosta di roccia solida che galleggia sul magma.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-06",
+    "type": "mc",
+    "q": "Su che cosa galleggia la placca terrestre?",
+    "options": [
+      "Sull'oceano",
+      "Sul nucleo",
+      "Sul magma"
+    ],
+    "answer": 2,
+    "why": "La crosta solida galleggia sul magma.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-07",
+    "type": "write",
+    "q": "Completa: il magma è roccia ___. Scrivi la parola che manca.",
+    "answers": [
+      "fusa"
+    ],
+    "why": "Il magma è roccia fusa, cioè sciolta dal calore.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-08",
+    "type": "order",
+    "q": "Metti in ordine gli strati della Terra dall'esterno verso l'interno.",
+    "items": [
+      "Crosta terrestre",
+      "Mantello",
+      "Nucleo"
+    ],
+    "why": "Fuori c'è la crosta, poi il mantello e al centro il nucleo.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-09",
+    "type": "mc",
+    "q": "Quale strato della Terra sta fra la crosta e il nucleo?",
+    "options": [
+      "Il magma",
+      "Il mantello",
+      "La placca"
+    ],
+    "answer": 1,
+    "why": "Fra la crosta (fuori) e il nucleo (al centro) c'è il mantello.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-10",
+    "type": "write",
+    "q": "Come si chiama lo strato al centro della Terra? Scrivi il nome.",
+    "answers": [
+      "nucleo",
+      "il nucleo"
+    ],
+    "why": "Al centro della Terra c'è il nucleo.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-11",
+    "type": "mc",
+    "q": "In una pentola scaldata da sotto, l'acqua calda sale, in alto si raffredda e ridiscende. Come si chiama questo movimento?",
+    "options": [
+      "Divergenza",
+      "Convergenza",
+      "Moto convettivo",
+      "Deriva"
+    ],
+    "answer": 2,
+    "why": "Questo giro dell'acqua che sale e scende si chiama moto convettivo.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-12",
+    "type": "write",
+    "q": "Come si chiama il movimento del magma che sale scaldato e ridiscende raffreddato? Scrivi il nome (moto …).",
+    "answers": [
+      "moto convettivo",
+      "moti convettivi",
+      "il moto convettivo",
+      "i moti convettivi"
+    ],
+    "why": "Sono i moti convettivi, come nell'acqua di una pentola sul fuoco.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-13",
+    "type": "mc",
+    "q": "Che cosa scalda la parte bassa del mantello?",
+    "options": [
+      "La crosta terrestre",
+      "Il nucleo",
+      "L'oceano"
+    ],
+    "answer": 1,
+    "why": "È il nucleo a scaldare la parte profonda del mantello.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-14",
+    "type": "mc",
+    "q": "Che cosa succede al magma quando si scalda?",
+    "options": [
+      "Diventa meno denso e più leggero, e sale",
+      "Diventa più denso e più pesante, e scende",
+      "Diventa roccia solida e si ferma"
+    ],
+    "answer": 0,
+    "why": "Il magma caldo è più leggero e sale verso l'alto.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-15",
+    "type": "tf",
+    "q": "Arrivato in cima, il magma si raffredda e ridiscende verso il nucleo.",
+    "answer": true,
+    "why": "Sì: è la seconda metà del moto convettivo.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-16",
+    "type": "order",
+    "q": "Metti in ordine le fasi di un moto convettivo nella Terra, dalla prima all'ultima.",
+    "items": [
+      "Il nucleo scalda il magma nella parte bassa del mantello",
+      "Il magma diventa più leggero e sale",
+      "In cima il magma si raffredda",
+      "Il magma ridiscende verso il nucleo"
+    ],
+    "why": "Il magma si scalda in basso, sale, si raffredda in alto e ridiscende: poi il giro ricomincia.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-17",
+    "type": "tf",
+    "q": "In superficie la crosta si crepa per la spinta del magma.",
+    "answer": true,
+    "why": "Sì: il magma spinge e la crosta si spacca.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-18",
+    "type": "write",
+    "q": "Che cosa forma il magma quando esce dalle crepe della crosta? Scrivi il nome.",
+    "answers": [
+      "vulcani",
+      "i vulcani",
+      "vulcano",
+      "un vulcano"
+    ],
+    "why": "Il magma che esce dalle crepe forma i vulcani.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-19",
+    "type": "mc",
+    "q": "Che cosa significa «divergenza»?",
+    "options": [
+      "Scontro",
+      "Allontanamento",
+      "Sfregamento"
+    ],
+    "answer": 1,
+    "why": "Nella divergenza due placche si allontanano.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-20",
+    "type": "mc",
+    "q": "Che cosa significa «convergenza»?",
+    "options": [
+      "Allontanamento",
+      "Piegamento",
+      "Scontro"
+    ],
+    "answer": 2,
+    "why": "Nella convergenza due placche si scontrano.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-21",
+    "type": "match",
+    "q": "Abbina ogni termine al suo significato.",
+    "pairs": [
+      [
+        "Divergenza",
+        "Allontanamento"
+      ],
+      [
+        "Convergenza",
+        "Scontro"
+      ],
+      [
+        "Magma",
+        "Roccia fusa"
+      ],
+      [
+        "Zolla",
+        "Immenso pezzo di crosta"
+      ],
+      [
+        "Tettonica",
+        "Studio dei movimenti della crosta"
+      ]
+    ],
+    "why": "Sono le parole chiave della lezione su placche e montagne.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-22",
+    "type": "mc",
+    "q": "Che cosa si forma fra due placche che si allontanano?",
+    "options": [
+      "Nuova crosta oceanica e un nuovo oceano",
+      "Una fossa oceanica e una catena montuosa",
+      "Un lago d'acqua dolce"
+    ],
+    "answer": 0,
+    "why": "Nella divergenza nasce nuova crosta oceanica e si apre un nuovo oceano.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-23",
+    "type": "mc",
+    "q": "Che cosa si forma quando due placche si scontrano?",
+    "options": [
+      "Nuova crosta oceanica e un nuovo oceano",
+      "Una fossa oceanica e una catena montuosa",
+      "Soltanto vulcani"
+    ],
+    "answer": 1,
+    "why": "Nella convergenza si formano una fossa oceanica e una catena montuosa.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-24",
+    "type": "match",
+    "q": "Abbina ogni situazione a ciò che produce.",
+    "pairs": [
+      [
+        "Divergenza",
+        "Un nuovo oceano"
+      ],
+      [
+        "Convergenza",
+        "Una fossa e una catena montuosa"
+      ],
+      [
+        "Sfregamento delle placche",
+        "Magma"
+      ],
+      [
+        "Magma che esce dalle crepe",
+        "Vulcani"
+      ]
+    ],
+    "why": "Allontanandosi le placche aprono un oceano, scontrandosi alzano montagne; lo sfregamento genera magma, che esce formando vulcani.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-25",
+    "type": "tf",
+    "q": "Il movimento delle placche si nota grazie a due fenomeni: i vulcani e i terremoti.",
+    "answer": true,
+    "why": "Sì: vulcani e terremoti mostrano che le placche si muovono.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-26",
+    "type": "mc",
+    "q": "Che cosa si trova soprattutto nella divergenza?",
+    "options": [
+      "Catene montuose",
+      "Fosse oceaniche",
+      "Vulcani"
+    ],
+    "answer": 2,
+    "why": "Dove le placche si allontanano ci sono soprattutto vulcani.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-27",
+    "type": "mc",
+    "q": "Nella convergenza, da che cosa nascono le montagne?",
+    "options": [
+      "Solo dalle eruzioni vulcaniche",
+      "Sia dal piegamento della crosta sia dalle eruzioni vulcaniche",
+      "Solo dal piegamento della crosta"
+    ],
+    "answer": 1,
+    "why": "Le montagne della convergenza nascono dal piegamento della crosta e anche dalle eruzioni.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-28",
+    "type": "mc",
+    "q": "Le numerose catene montuose a sud dell'Europa sono il risultato…",
+    "options": [
+      "dell'allontanamento tra la placca Eurasiatica e quella Africana",
+      "dello scontro tra la placca Eurasiatica e quella Africana",
+      "dello scontro tra la placca Nordamericana e quella Sudamericana"
+    ],
+    "answer": 1,
+    "why": "Le montagne del sud Europa nascono dallo scontro fra placca Eurasiatica e placca Africana.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-29",
+    "type": "write",
+    "q": "Con quale placca si scontra la placca Africana, formando le montagne del sud Europa? Scrivi il nome della placca.",
+    "answers": [
+      "euroasiatica",
+      "eurasiatica",
+      "placca euroasiatica",
+      "placca eurasiatica",
+      "la placca euroasiatica",
+      "la placca eurasiatica"
+    ],
+    "why": "È la placca Eurasiatica (o euroasiatica): il loro scontro ha alzato le montagne del sud Europa.",
+    "src": "Appunti · Placche e montagne"
+  },
+  {
+    "id": "placche-30",
+    "type": "tf",
+    "q": "Le catene montuose del sud Europa sono nate da una divergenza fra due placche.",
+    "answer": false,
+    "why": "No: sono nate da una convergenza, cioè dallo scontro fra placca Eurasiatica e Africana.",
+    "src": "Appunti · Placche e montagne"
+  }
+]

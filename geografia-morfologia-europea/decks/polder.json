@@ -1,0 +1,375 @@
+[
+  {
+    "id": "polder-01",
+    "type": "mc",
+    "q": "Che cos'è un polder?",
+    "options": [
+      "Una baia poco profonda aperta sul mare",
+      "Un tratto di mare asciugato artificialmente",
+      "Un lago d'acqua dolce chiuso da una diga",
+      "Un mulino che pompa l'acqua"
+    ],
+    "answer": 1,
+    "why": "Un polder è un tratto di mare prosciugato dall'uomo con dighe e sistemi di drenaggio.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-02",
+    "type": "mc",
+    "q": "Che cosa significa la parola «polder»?",
+    "options": [
+      "«Tutte le terre»",
+      "«Terra coltivabile»",
+      "«Terra prosciugata»"
+    ],
+    "answer": 2,
+    "why": "Polder vuol dire «terra prosciugata».",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-03",
+    "type": "write",
+    "q": "Da quale lingua viene la parola «polder»? Scrivi l'aggettivo (origine …).",
+    "answers": [
+      "fiamminga",
+      "fiammingo"
+    ],
+    "why": "Polder è un termine di origine fiamminga.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-04",
+    "type": "tf",
+    "q": "La parola «polder» è di origine greca.",
+    "answer": false,
+    "why": "No: è di origine fiamminga. È «Pangea» a venire dal greco.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-05",
+    "type": "mc",
+    "q": "Con che cosa si asciuga un tratto di mare per creare un polder?",
+    "options": [
+      "Con dighe e sistemi di drenaggio",
+      "Con giunchi e canne",
+      "Con la bassa marea soltanto"
+    ],
+    "answer": 0,
+    "why": "Per creare un polder si costruiscono dighe e si usano sistemi di drenaggio dell'acqua.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-06",
+    "type": "mc",
+    "q": "Da quando gli olandesi guadagnano terreni dal mare?",
+    "options": [
+      "Dall'VIII secolo",
+      "Dal XIII secolo",
+      "Dal XX secolo"
+    ],
+    "answer": 1,
+    "why": "Gli olandesi conquistano terre al mare già dal XIII secolo.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-07",
+    "type": "mc",
+    "q": "Perché gli olandesi hanno guadagnato terreni dal mare?",
+    "options": [
+      "Per creare laghi d'acqua dolce",
+      "Per costruire mulini a vento",
+      "Per praticare l'agricoltura"
+    ],
+    "answer": 2,
+    "why": "I terreni strappati al mare servivano per coltivare.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-08",
+    "type": "write",
+    "q": "Quanti km² di mare hanno trasformato i Paesi Bassi in terreni coltivabili? Scrivi il numero.",
+    "answers": [
+      "7000",
+      "7000 km²",
+      "7000 km2"
+    ],
+    "why": "In otto secoli i Paesi Bassi hanno trasformato più di 7000 km² di mare in campi.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-09",
+    "type": "write",
+    "q": "In quanti secoli i Paesi Bassi hanno trasformato più di 7000 km² di mare in terreni? Scrivi il numero.",
+    "answers": [
+      "8",
+      "otto"
+    ],
+    "why": "Ci sono voluti otto secoli, dal XIII secolo a oggi.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-10",
+    "type": "mc",
+    "q": "Per confronto, quanto è grande il Canton Ticino?",
+    "options": [
+      "7000 km²",
+      "2812 km²",
+      "4650 km²"
+    ],
+    "answer": 1,
+    "why": "Il Ticino misura 2812 km²: i polder olandesi sono più del doppio.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-11",
+    "type": "tf",
+    "q": "I terreni strappati al mare dai Paesi Bassi sono più grandi di tutto il Canton Ticino.",
+    "answer": true,
+    "why": "Sì: più di 7000 km² contro i 2812 km² del Ticino.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-12",
+    "type": "mc",
+    "q": "Perché l'Olanda si chiama anche «Paesi Bassi»?",
+    "options": [
+      "Perché i polder si trovano sotto il livello del mare",
+      "Perché l'Olanda è molto pianeggiante",
+      "Perché si affaccia sul Mare del Nord"
+    ],
+    "answer": 0,
+    "why": "Il nome Paesi Bassi ricorda che i polder sono al di sotto del livello del mare.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-13",
+    "type": "tf",
+    "q": "I polder si trovano al di sotto del livello del mare.",
+    "answer": true,
+    "why": "Sì, ed è per questo che l'Olanda è chiamata anche Paesi Bassi.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-14",
+    "type": "mc",
+    "q": "A che cosa servivano i famosi mulini a vento olandesi?",
+    "options": [
+      "A far entrare l'acqua di mare nei campi",
+      "A pompare l'acqua dal polder verso il mare",
+      "A chiudere le chiuse della diga"
+    ],
+    "answer": 1,
+    "why": "I mulini pompavano l'acqua fuori dal polder, verso il mare.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-15",
+    "type": "mc",
+    "q": "Da che cosa sono stati sostituiti oggi i mulini a vento?",
+    "options": [
+      "Da canali di drenaggio",
+      "Da nuove dighe",
+      "Da pompe a benzina o elettriche",
+      "Da giunchi"
+    ],
+    "answer": 2,
+    "why": "Oggi il lavoro dei mulini lo fanno pompe a benzina o elettriche.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-16",
+    "type": "mc",
+    "q": "Che cos'era lo Zuiderzee prima dei lavori?",
+    "options": [
+      "Un lago d'acqua dolce",
+      "Una baia poco profonda aperta sul mare",
+      "Un polder già coltivato"
+    ],
+    "answer": 1,
+    "why": "Lo Zuiderzee era una baia poco profonda, aperta sul mare e sulle sue maree.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-17",
+    "type": "write",
+    "q": "Su quale mare si apriva la baia dello Zuiderzee? Scrivi il nome.",
+    "answers": [
+      "Mare del Nord",
+      "il Mare del Nord"
+    ],
+    "why": "Lo Zuiderzee era aperto sul Mare del Nord e sulle sue maree.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-18",
+    "type": "mc",
+    "q": "Che cosa crea la diga di chiusura, separando la baia dal mare?",
+    "options": [
+      "Un lago d'acqua dolce",
+      "Un nuovo polder coltivato",
+      "Una baia aperta sulle maree"
+    ],
+    "answer": 0,
+    "why": "La diga di chiusura separa la baia dal mare e crea un lago d'acqua dolce.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-19",
+    "type": "write",
+    "q": "Come si chiama il lago d'acqua dolce creato dalla diga di chiusura? Scrivi il nome.",
+    "answers": [
+      "IJsselmeer"
+    ],
+    "why": "Chiudendo lo Zuiderzee è nato il lago IJsselmeer.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-20",
+    "type": "tf",
+    "q": "Con l'alta marea, l'acqua del mare entra nel lago IJsselmeer attraverso le chiuse della diga.",
+    "answer": false,
+    "why": "No: l'acqua del lago esce verso il mare con la bassa marea, e l'acqua di mare non può entrare.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-21",
+    "type": "mc",
+    "q": "Che cosa isola la seconda diga?",
+    "options": [
+      "La baia dal Mare del Nord",
+      "La parte del lago più vicina alla costa",
+      "I canali di drenaggio dai campi"
+    ],
+    "answer": 1,
+    "why": "La seconda diga chiude la parte del lago vicina alla costa, che poi viene prosciugata.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-22",
+    "type": "mc",
+    "q": "Una volta prosciugato il lago, perché si seminano dei giunchi?",
+    "options": [
+      "Per pompare via l'acqua rimasta",
+      "Per proteggere la superficie e aiutare il suolo a formarsi",
+      "Per rinforzare la diga di chiusura"
+    ],
+    "answer": 1,
+    "why": "Le canne proteggono il terreno appena liberato dall'acqua e aiutano a formare il suolo.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-23",
+    "type": "write",
+    "q": "Quali piante si seminano sul fondo appena prosciugato? Scrivi il nome.",
+    "answers": [
+      "giunchi",
+      "i giunchi",
+      "giunco",
+      "canne",
+      "le canne",
+      "canna"
+    ],
+    "why": "Si seminano giunchi, cioè canne, per proteggere la superficie.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-24",
+    "type": "mc",
+    "q": "Dove sboccano i canali di drenaggio scavati nel polder?",
+    "options": [
+      "Direttamente nel Mare del Nord",
+      "Nei campi coltivati",
+      "Alle stazioni di pompaggio"
+    ],
+    "answer": 2,
+    "why": "I canali portano l'acqua alle stazioni di pompaggio.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-25",
+    "type": "write",
+    "q": "Quanti anni servono circa perché il suolo di un polder si formi? Scrivi il numero.",
+    "answers": [
+      "5",
+      "cinque"
+    ],
+    "why": "Ci vogliono circa 5 anni prima che il polder si possa coltivare.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-26",
+    "type": "order",
+    "q": "Metti in ordine le fasi della nascita di un polder, dalla prima all'ultima.",
+    "items": [
+      "Lo Zuiderzee è una baia aperta sul Mare del Nord",
+      "La diga di chiusura crea il lago IJsselmeer",
+      "Una seconda diga isola una parte del lago, che viene prosciugata",
+      "Dopo circa 5 anni il suolo è pronto per essere coltivato"
+    ],
+    "why": "Prima la baia, poi la diga di chiusura e il lago, poi la seconda diga e il prosciugamento, infine il suolo coltivabile.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-27",
+    "type": "order",
+    "q": "Metti in ordine questi lavori nel polder, dal primo all'ultimo.",
+    "items": [
+      "Si costruisce la seconda diga",
+      "Si pompa via l'acqua della zona isolata",
+      "Si seminano i giunchi",
+      "Si coltiva il polder"
+    ],
+    "why": "Si chiude la zona, si pompa via l'acqua, si seminano le canne e, quando il suolo è formato, si coltiva.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-28",
+    "type": "match",
+    "q": "Abbina ogni elemento al suo compito.",
+    "pairs": [
+      [
+        "Diga di chiusura",
+        "Separa la baia dal mare"
+      ],
+      [
+        "Stazioni di pompaggio",
+        "Rigettano l'acqua nell'IJsselmeer"
+      ],
+      [
+        "Giunchi",
+        "Proteggono la superficie liberata"
+      ],
+      [
+        "Canali di drenaggio",
+        "Portano l'acqua alle pompe"
+      ]
+    ],
+    "why": "Ogni opera ha il suo compito: chiudere, pompare, proteggere il suolo, raccogliere l'acqua.",
+    "src": "Scheda 8 · I polder olandesi"
+  },
+  {
+    "id": "polder-29",
+    "type": "match",
+    "q": "Abbina ogni nome a ciò che indica.",
+    "pairs": [
+      [
+        "Zuiderzee",
+        "Baia poco profonda"
+      ],
+      [
+        "IJsselmeer",
+        "Lago d'acqua dolce"
+      ],
+      [
+        "Polder",
+        "Mare asciugato artificialmente"
+      ],
+      [
+        "Paesi Bassi",
+        "Altro nome dell'Olanda"
+      ]
+    ],
+    "why": "Lo Zuiderzee era la baia, l'IJsselmeer è il lago nato dalla diga, il polder è la terra prosciugata.",
+    "src": "Scheda 8 · I polder olandesi"
+  }
+]

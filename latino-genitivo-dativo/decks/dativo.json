@@ -1,0 +1,440 @@
+[
+  {
+    "id": "dativo-01",
+    "type": "mc",
+    "q": "Quale funzione logica esprime il dativo?",
+    "options": [
+      "Complemento di termine",
+      "Complemento di specificazione",
+      "Complemento oggetto",
+      "Soggetto"
+    ],
+    "answer": 0,
+    "why": "Il dativo esprime il complemento di termine: «alla gallina».",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-02",
+    "type": "mc",
+    "q": "Qual è la desinenza del dativo plurale nella 1ª declinazione?",
+    "options": [
+      "-arum",
+      "-is",
+      "-as",
+      "-ae"
+    ],
+    "answer": 1,
+    "why": "Dativo singolare -ae, dativo plurale -is: gallinae, gallinis.",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-03",
+    "type": "mc",
+    "q": "Qual è la desinenza del dativo singolare nella 1ª declinazione?",
+    "options": [
+      "-is",
+      "-am",
+      "-ae",
+      "-arum"
+    ],
+    "answer": 2,
+    "why": "Il dativo singolare finisce in -ae: gallinae = alla gallina.",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-04",
+    "type": "tf",
+    "q": "La desinenza -ae può indicare il genitivo singolare, il dativo singolare o il nominativo plurale.",
+    "answer": true,
+    "why": "Sono tre forme uguali: è il resto della frase a dire quale.",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-05",
+    "type": "match",
+    "q": "Abbina ogni caso della 1ª declinazione alla sua desinenza.",
+    "pairs": [
+      [
+        "Dativo singolare",
+        "-ae"
+      ],
+      [
+        "Dativo plurale",
+        "-is"
+      ],
+      [
+        "Genitivo plurale",
+        "-arum"
+      ],
+      [
+        "Accusativo plurale",
+        "-as"
+      ]
+    ],
+    "why": "Dativo -ae, -is; genitivo plurale -arum; accusativo plurale -as.",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-06",
+    "type": "tf",
+    "q": "In italiano il dativo si rende con la preposizione «a», semplice o articolata (al, alla, alle…).",
+    "answer": true,
+    "why": "Il complemento di termine si rende con «a»: «alle galline».",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-07",
+    "type": "tf",
+    "q": "Il nome «dativo» viene dal verbo latino «dare».",
+    "answer": true,
+    "why": "Dativo viene da dare: «Agricola gallinae escam dat», il contadino dà il cibo alla gallina.",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-08",
+    "type": "mc",
+    "q": "Da che cosa dipende molto spesso un nome al dativo?",
+    "options": [
+      "Da un verbo",
+      "Da un avverbio",
+      "Da una congiunzione"
+    ],
+    "answer": 0,
+    "why": "Il dativo dipende molto spesso da un verbo: si dice che il verbo «regge» il dativo.",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-09",
+    "type": "write",
+    "q": "Scrivi il dativo singolare di «magistra».",
+    "answers": [
+      "magistrae"
+    ],
+    "why": "Il dativo singolare si forma con -ae: magistrae = alla maestra.",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-10",
+    "type": "write",
+    "q": "Scrivi il dativo plurale di «puella».",
+    "answers": [
+      "puellis"
+    ],
+    "why": "Il dativo plurale si forma con -is: puellis = alle ragazze.",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-11",
+    "type": "write",
+    "q": "Scrivi il dativo plurale di «nauta».",
+    "answers": [
+      "nautis"
+    ],
+    "why": "Anche i maschili fanno il dativo plurale in -is: nautis = ai marinai.",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-12",
+    "type": "write",
+    "q": "Scrivi il dativo plurale di «gallina».",
+    "answers": [
+      "gallinis"
+    ],
+    "why": "Gallinis = alle galline, come in «Agricola gallinis escam dat».",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-13",
+    "type": "write",
+    "q": "Scrivi il dativo plurale di «discipula».",
+    "answers": [
+      "discipulis"
+    ],
+    "why": "Discipulis = alle allieve, come in «Magistra discipulis respondet».",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-14",
+    "type": "write",
+    "q": "Scrivi il dativo plurale di «incola».",
+    "answers": [
+      "incolis"
+    ],
+    "why": "Incolis = agli abitanti, come in «Dea incolis victoriam dat».",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-15",
+    "type": "mc",
+    "q": "Che cosa vuol dire «Agricola gallinis escam dat»?",
+    "options": [
+      "Il contadino dà il cibo alla gallina",
+      "Il contadino dà il cibo alle galline",
+      "Le galline danno il cibo al contadino",
+      "La gallina dà il cibo al contadino"
+    ],
+    "answer": 1,
+    "why": "Gallinis è dativo plurale (alle galline); agricola è il soggetto.",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-16",
+    "type": "write",
+    "q": "Scrivi in latino: «Il contadino dà il cibo alla gallina».",
+    "answers": [
+      "Agricola gallinae escam dat",
+      "Agricola gallinae dat escam",
+      "Agricola escam gallinae dat",
+      "Agricola escam dat gallinae",
+      "Agricola dat gallinae escam",
+      "Agricola dat escam gallinae",
+      "Gallinae agricola escam dat",
+      "Gallinae agricola dat escam",
+      "Gallinae escam agricola dat",
+      "Gallinae escam dat agricola",
+      "Gallinae dat agricola escam",
+      "Gallinae dat escam agricola",
+      "Escam agricola gallinae dat",
+      "Escam agricola dat gallinae",
+      "Escam gallinae agricola dat",
+      "Escam gallinae dat agricola",
+      "Escam dat agricola gallinae",
+      "Escam dat gallinae agricola",
+      "Dat agricola gallinae escam",
+      "Dat agricola escam gallinae",
+      "Dat gallinae agricola escam",
+      "Dat gallinae escam agricola",
+      "Dat escam agricola gallinae",
+      "Dat escam gallinae agricola"
+    ],
+    "why": "Alla gallina è dativo singolare (gallinae); il cibo è l'oggetto (escam).",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-17",
+    "type": "write",
+    "q": "Scrivi in latino: «L'allieva dà la rosa alla maestra».",
+    "answers": [
+      "Discipula magistrae rosam dat",
+      "Discipula magistrae dat rosam",
+      "Discipula rosam magistrae dat",
+      "Discipula rosam dat magistrae",
+      "Discipula dat magistrae rosam",
+      "Discipula dat rosam magistrae",
+      "Magistrae discipula rosam dat",
+      "Magistrae discipula dat rosam",
+      "Magistrae rosam discipula dat",
+      "Magistrae rosam dat discipula",
+      "Magistrae dat discipula rosam",
+      "Magistrae dat rosam discipula",
+      "Rosam discipula magistrae dat",
+      "Rosam discipula dat magistrae",
+      "Rosam magistrae discipula dat",
+      "Rosam magistrae dat discipula",
+      "Rosam dat discipula magistrae",
+      "Rosam dat magistrae discipula",
+      "Dat discipula magistrae rosam",
+      "Dat discipula rosam magistrae",
+      "Dat magistrae discipula rosam",
+      "Dat magistrae rosam discipula",
+      "Dat rosam discipula magistrae",
+      "Dat rosam magistrae discipula"
+    ],
+    "why": "Alla maestra è dativo singolare (magistrae); la rosa è l'oggetto (rosam).",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-18",
+    "type": "match",
+    "q": "In «Discipula magistrae rosam dat», abbina ogni parola alla sua funzione logica.",
+    "pairs": [
+      [
+        "Discipula",
+        "Soggetto"
+      ],
+      [
+        "dat",
+        "Predicato verbale"
+      ],
+      [
+        "rosam",
+        "Complemento oggetto"
+      ],
+      [
+        "magistrae",
+        "Complemento di termine"
+      ]
+    ],
+    "why": "Dat è transitivo: regge il complemento oggetto rosam e il complemento di termine magistrae.",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-19",
+    "type": "tf",
+    "q": "In «Discipula magistrae paret» il verbo è intransitivo: non regge un complemento oggetto.",
+    "answer": true,
+    "why": "Paret (obbedisce) ha solo il complemento di termine magistrae: «L'allieva obbedisce alla maestra».",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-20",
+    "type": "tf",
+    "q": "In «Discipula magistrae rosam dat» il verbo è intransitivo.",
+    "answer": false,
+    "why": "Dat è transitivo: oltre al dativo magistrae regge il complemento oggetto rosam.",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-21",
+    "type": "write",
+    "q": "Traduci in italiano: «Discipula magistrae paret».",
+    "answers": [
+      "L'allieva obbedisce alla maestra"
+    ],
+    "why": "Paret regge il dativo magistrae: «obbedisce alla maestra».",
+    "src": "GR.10 · Il dativo"
+  },
+  {
+    "id": "dativo-22",
+    "type": "write",
+    "q": "Traduci in italiano: «Ancilla dominae oboedit».",
+    "answers": [
+      "La serva obbedisce alla padrona",
+      "La serva obbedisce alla signora",
+      "L'ancella obbedisce alla padrona",
+      "L'ancella obbedisce alla signora"
+    ],
+    "why": "Oboedit (obbedisce) regge il dativo dominae: «alla padrona».",
+    "src": "GR.10 · Il dativo (frase di esercizio)"
+  },
+  {
+    "id": "dativo-23",
+    "type": "mc",
+    "q": "In «Ancilla dominae oboedit», che funzione logica ha «dominae»?",
+    "options": [
+      "Complemento di termine",
+      "Complemento di specificazione",
+      "Soggetto",
+      "Complemento oggetto"
+    ],
+    "answer": 0,
+    "why": "Oboedio regge il dativo: dominae è il complemento di termine (alla padrona).",
+    "src": "GR.10 · Il dativo (frase di esercizio)"
+  },
+  {
+    "id": "dativo-24",
+    "type": "write",
+    "q": "Traduci in italiano: «Domina ancillae imperat».",
+    "answers": [
+      "La padrona comanda alla serva",
+      "La padrona comanda all'ancella",
+      "La padrona ordina alla serva",
+      "La padrona ordina all'ancella",
+      "La signora comanda alla serva",
+      "La signora comanda all'ancella",
+      "La signora ordina alla serva",
+      "La signora ordina all'ancella"
+    ],
+    "why": "Imperat regge il dativo ancillae: «comanda alla serva».",
+    "src": "GR.10 · Il dativo (frase di esercizio)"
+  },
+  {
+    "id": "dativo-25",
+    "type": "write",
+    "q": "Traduci in italiano: «Rosa puellae placet».",
+    "answers": [
+      "La rosa piace alla ragazza",
+      "La rosa piace alla fanciulla"
+    ],
+    "why": "Placet regge il dativo puellae: «piace alla ragazza».",
+    "src": "GR.10 · Il dativo (frase di esercizio)"
+  },
+  {
+    "id": "dativo-26",
+    "type": "write",
+    "q": "Traduci in italiano: «Poeta puellis rosas donat».",
+    "answers": [
+      "Il poeta dona le rose alle ragazze",
+      "Il poeta dona le rose alle fanciulle"
+    ],
+    "why": "Puellis è dativo plurale (alle ragazze), rosas l'oggetto.",
+    "src": "GR.10 · Il dativo (frase di esercizio)"
+  },
+  {
+    "id": "dativo-27",
+    "type": "write",
+    "q": "Scrivi in latino: «La maestra risponde alle allieve».",
+    "answers": [
+      "Magistra discipulis respondet",
+      "Magistra respondet discipulis",
+      "Discipulis magistra respondet",
+      "Discipulis respondet magistra",
+      "Respondet magistra discipulis",
+      "Respondet discipulis magistra"
+    ],
+    "why": "Alle allieve è dativo plurale: discipulis.",
+    "src": "GR.10 · Il dativo (frase di esercizio)"
+  },
+  {
+    "id": "dativo-28",
+    "type": "write",
+    "q": "Scrivi in latino: «Il poeta risponde ai marinai».",
+    "answers": [
+      "Poeta nautis respondet",
+      "Poeta respondet nautis",
+      "Nautis poeta respondet",
+      "Nautis respondet poeta",
+      "Respondet poeta nautis",
+      "Respondet nautis poeta"
+    ],
+    "why": "Ai marinai è dativo plurale: nautis.",
+    "src": "GR.10 · Il dativo (frase di esercizio)"
+  },
+  {
+    "id": "dativo-29",
+    "type": "write",
+    "q": "Completa con la parola latina che manca: «Nauta ___ epistulam scribit» (Il marinaio scrive la lettera alla ragazza).",
+    "answers": [
+      "puellae"
+    ],
+    "why": "Alla ragazza è dativo singolare: puellae.",
+    "src": "GR.10 · Il dativo (frase di esercizio)"
+  },
+  {
+    "id": "dativo-30",
+    "type": "write",
+    "q": "Completa con la parola latina che manca: «Dea ___ victoriam dat» (La dea dà la vittoria agli abitanti).",
+    "answers": [
+      "incolis"
+    ],
+    "why": "Agli abitanti è dativo plurale di incola: incolis.",
+    "src": "GR.10 · Il dativo (frase di esercizio)"
+  },
+  {
+    "id": "dativo-31",
+    "type": "mc",
+    "q": "Che cosa vuol dire «Poeta puellae victoriam narrat»?",
+    "options": [
+      "Il poeta racconta la vittoria alla ragazza",
+      "La ragazza racconta la vittoria al poeta",
+      "Il poeta racconta le vittorie alle ragazze",
+      "Il poeta dona la vittoria alla ragazza"
+    ],
+    "answer": 0,
+    "why": "Poeta è il soggetto, victoriam l'oggetto, puellae il complemento di termine e narrat vuol dire «racconta».",
+    "src": "GR.10 · Il dativo (frase di esercizio)"
+  },
+  {
+    "id": "dativo-32",
+    "type": "order",
+    "q": "Metti le parole di «Ancilla dominae aquam praebet» nell'ordine della frase italiana «La serva offre l'acqua alla padrona», dalla prima all'ultima.",
+    "items": [
+      "ancilla",
+      "praebet",
+      "aquam",
+      "dominae"
+    ],
+    "why": "In italiano: soggetto (ancilla), predicato (praebet), complemento oggetto (aquam), complemento di termine (dominae).",
+    "src": "GR.10 · Il dativo (frase di esercizio)"
+  }
+]

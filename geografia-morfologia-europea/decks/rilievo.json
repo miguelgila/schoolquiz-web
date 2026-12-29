@@ -1,0 +1,286 @@
+[
+  {
+    "id": "rilievo-01",
+    "type": "mc",
+    "q": "Sulla cartina del rilievo d'Europa, che cosa indica il colore bianco?",
+    "options": [
+      "Una zona pianeggiante",
+      "Una zona collinosa",
+      "Una zona montagnosa"
+    ],
+    "answer": 0,
+    "why": "Nella legenda il bianco indica le pianure, il giallo le colline e il marrone le montagne.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-02",
+    "type": "mc",
+    "q": "Sulla cartina del rilievo, di che colore sono le zone collinose?",
+    "options": [
+      "Marrone",
+      "Giallo",
+      "Bianco"
+    ],
+    "answer": 1,
+    "why": "Le colline sono in giallo; il marrone è per le montagne e il bianco per le pianure.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-03",
+    "type": "write",
+    "q": "Sulla cartina del rilievo, di che colore sono le zone montagnose? Scrivi il colore.",
+    "answers": [
+      "marrone",
+      "rosso",
+      "marrone rosso",
+      "rosso marrone"
+    ],
+    "why": "Le montagne sono in marrone, le colline in giallo e le pianure in bianco.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-04",
+    "type": "match",
+    "q": "Abbina ogni colore della cartina al tipo di rilievo.",
+    "pairs": [
+      [
+        "Bianco",
+        "Pianeggiante"
+      ],
+      [
+        "Giallo",
+        "Collinoso"
+      ],
+      [
+        "Marrone",
+        "Montagnoso"
+      ]
+    ],
+    "why": "La legenda usa tre colori: bianco per le pianure, giallo per le colline, marrone per le montagne.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-05",
+    "type": "mc",
+    "q": "Quale parte dell'Europa è molto montagnosa?",
+    "options": [
+      "La parte centrale",
+      "La parte orientale",
+      "L'Europa meridionale"
+    ],
+    "answer": 2,
+    "why": "Dalla cartina si vede che il sud dell'Europa è molto montagnoso.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-06",
+    "type": "mc",
+    "q": "Com'è il rilievo della parte centrale e orientale dell'Europa?",
+    "options": [
+      "Molto montagnoso",
+      "Molto pianeggiante",
+      "Sotto il livello del mare"
+    ],
+    "answer": 1,
+    "why": "Il centro e l'est dell'Europa sono in gran parte pianure.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-07",
+    "type": "mc",
+    "q": "Che cosa troviamo a nord dell'Europa, in Scandinavia e in Islanda?",
+    "options": [
+      "Montagne e colline",
+      "Solo pianure",
+      "Zone sotto il livello del mare"
+    ],
+    "answer": 0,
+    "why": "A nord, in Scandinavia e in Islanda, ci sono montagne e colline.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-08",
+    "type": "match",
+    "q": "Abbina ogni parte dell'Europa al suo rilievo.",
+    "pairs": [
+      [
+        "Europa meridionale",
+        "Molto montagnosa"
+      ],
+      [
+        "Europa centrale e orientale",
+        "Molto pianeggiante"
+      ],
+      [
+        "Scandinavia e Islanda",
+        "Montagne e colline"
+      ]
+    ],
+    "why": "Il sud è montagnoso, il centro e l'est sono pianeggianti, il nord ha montagne e colline.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-09",
+    "type": "tf",
+    "q": "I mari attorno all'Europa hanno tutti più o meno la stessa profondità.",
+    "answer": false,
+    "why": "No: le profondità sono molto diverse, da qualche decina di metri a migliaia di metri.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-10",
+    "type": "write",
+    "q": "Qual è l'altezza media di tutta l'Europa sul livello del mare? Scrivi il numero di metri.",
+    "answers": [
+      "340",
+      "340 m"
+    ],
+    "why": "In media l'Europa si trova a 340 m sul livello del mare.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-11",
+    "type": "write",
+    "q": "Quale percentuale del territorio europeo si trova sotto i 150 m sul livello del mare? Scrivi il numero, senza il segno %.",
+    "answers": [
+      "44"
+    ],
+    "why": "Addirittura il 44 % del territorio europeo è sotto i 150 m.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-12",
+    "type": "mc",
+    "q": "Il 44 % del territorio europeo si trova sotto quale altitudine?",
+    "options": [
+      "340 m",
+      "150 m",
+      "0 m"
+    ],
+    "answer": 1,
+    "why": "Quasi metà dell'Europa, il 44 %, sta sotto i 150 m sul livello del mare.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-13",
+    "type": "tf",
+    "q": "L'altezza media dell'Europa è di 340 m sul livello del mare.",
+    "answer": true,
+    "why": "Sì: l'altezza media di tutta l'Europa è 340 m.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-14",
+    "type": "mc",
+    "q": "Quale di queste è una zona dell'Europa che si trova sotto il livello del mare?",
+    "options": [
+      "Il Caucaso",
+      "I polder olandesi",
+      "La Scandinavia",
+      "Il Mar Nero"
+    ],
+    "answer": 1,
+    "why": "Le due zone sotto il livello del mare sono i polder olandesi e la depressione caspica.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-15",
+    "type": "write",
+    "q": "Oltre ai polder olandesi, quale altra zona d'Europa si trova sotto il livello del mare? Scrivi il nome (depressione …).",
+    "answers": [
+      "depressione caspica",
+      "la depressione caspica",
+      "depressione del Mar Caspio",
+      "depressione del Caspio"
+    ],
+    "why": "La depressione caspica, attorno al Mar Caspio, è sotto il livello del mare come i polder olandesi.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-16",
+    "type": "mc",
+    "q": "Attorno a quale mare si trova la depressione caspica?",
+    "options": [
+      "Il Mar Nero",
+      "Il Mare del Nord",
+      "Il Mar Caspio"
+    ],
+    "answer": 2,
+    "why": "La depressione caspica è la zona attorno al Mar Caspio.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-17",
+    "type": "write",
+    "q": "Quale catena di montagne si trova fra il Mar Nero e il Mar Caspio? Scrivi il nome.",
+    "answers": [
+      "Caucaso",
+      "il Caucaso"
+    ],
+    "why": "Fra il Mar Nero e il Mar Caspio c'è la catena del Caucaso.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-18",
+    "type": "mc",
+    "q": "A che altezza si trova circa il Mar Caspio?",
+    "options": [
+      "0 m",
+      "−28 m",
+      "150 m",
+      "340 m"
+    ],
+    "answer": 1,
+    "why": "Il Mar Caspio è circa 28 metri sotto il livello del mare.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-19",
+    "type": "mc",
+    "q": "A che altezza si trova circa il Mar Nero?",
+    "options": [
+      "0 m",
+      "−28 m",
+      "340 m"
+    ],
+    "answer": 0,
+    "why": "Il Mar Nero è circa al livello del mare, a 0 m, mentre il Caspio è più in basso.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-20",
+    "type": "write",
+    "q": "Di quanti metri il Mar Caspio si trova sotto il livello del mare? Scrivi il numero.",
+    "answers": [
+      "28",
+      "28 m",
+      "−28",
+      "-28",
+      "−28 m",
+      "-28 m"
+    ],
+    "why": "Il Mar Caspio si trova a circa −28 m, cioè 28 metri sotto il livello del mare.",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-21",
+    "type": "order",
+    "q": "Metti in ordine queste altitudini dalla più alta alla più bassa.",
+    "items": [
+      "Altezza media dell'Europa (340 m)",
+      "Limite sotto cui sta il 44 % del territorio (150 m)",
+      "Mar Nero (0 m)",
+      "Mar Caspio (−28 m)"
+    ],
+    "why": "Si scende da 340 m (media europea) a 150 m, poi al Mar Nero (0 m) e infine al Mar Caspio (−28 m).",
+    "src": "Appunti · La morfologia europea"
+  },
+  {
+    "id": "rilievo-22",
+    "type": "tf",
+    "q": "La parte centrale e orientale dell'Europa è molto montagnosa.",
+    "answer": false,
+    "why": "No: il centro e l'est sono molto pianeggianti; è il sud a essere montagnoso.",
+    "src": "Appunti · La morfologia europea"
+  }
+]
