@@ -29,6 +29,8 @@ import unicodedata
 QUIZ_PREFIX = "window.QUIZ = "
 DIAGRAM_PREFIX = "window.DIAGRAM = "
 REGISTRY_PREFIX = "window.QUIZZES = "
+# School subjects a registry entry may have; the same list, in display order, is SUBJECTS in shared/landing.js.
+SUBJECTS = ("storia", "latino", "geografia", "scienze", "economia")
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP_DIRS = {"tools", "shared"}  # shared/diagram.js is the board engine, not a quiz
 MIN_DECK_QUESTIONS = 10
@@ -326,6 +328,9 @@ def validate_registry(registry, quiz_ids):
         for field in ("id", "path", "title", "subtitle"):
             if not _is_text(entry.get(field)):
                 errors.append("%s: missing or empty '%s'" % (label, field))
+        if entry.get("subject") not in SUBJECTS:
+            errors.append("%s: subject must be one of %s, got %r"
+                          % (label, ", ".join(SUBJECTS), entry.get("subject")))
         if not _is_text(entry_id):
             continue
         if entry.get("path") != entry_id + "/":

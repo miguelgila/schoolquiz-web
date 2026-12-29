@@ -15,9 +15,11 @@ JS_FILES = [ENGINE_PATH, LANDING_PATH, DIAGRAM_PATH]
 EXPECTED_IT = {
     "siteTitle": "Quiz scolastici",
     "siteSub": "Ripasso per la scuola",
-    "landingQuizzes": "Quiz disponibili",
     "landingDecks": "{0} mazzi · {1} domande",
-    "landingOthers": "Altri quiz",
+    "landingOthers": "Altri quiz:",
+    "subjectsAria": "Materia",
+    "subjAll": "Tutte",
+    "subjStoria": "Storia",
     "back": "Tutti i quiz",
     "decksAria": "Mazzo",
     "deckAll": "Tutto",
@@ -120,7 +122,7 @@ class I18nTest(unittest.TestCase):
         self.assertEqual(missing, {}, "keys used but not defined in ui.it")
 
     def test_every_key_is_used(self):
-        # Landing-only keys (siteSub, landingQuizzes, ...) are used by shared/landing.js,
+        # Landing-only keys (siteSub, landingDecks, ...) are used by shared/landing.js,
         # so this check only makes sense once both the engine and the landing page exist.
         if not os.path.isfile(ENGINE_PATH) or not JS_KEY_RE.search(_read(ENGINE_PATH)):
             self.skipTest("shared/engine.js has no UI strings yet")

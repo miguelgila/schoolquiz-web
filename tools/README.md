@@ -63,7 +63,8 @@ What it checks:
   one), numeric `x`, `y` inside the canvas, `side` `"l"` or `"r"`, numeric
   `ly` in `0..h`; slots on the same side are at least 40 units apart.
 - `quizzes.js`: one entry per quiz folder, each with `id`, `path` (equal to
-  `id + "/"`), `title` and `subtitle`. In the folder scan, its `decks` and
+  `id + "/"`), `subject` (one of `SUBJECTS` in the checker, the same list as
+  in `shared/landing.js`), `title` and `subtitle`. In the folder scan, its `decks` and
   `questions` counts must equal the real counts of that quiz (refresh them
   with `tools/merge_decks.py`); for a diagram quiz `questions` is the number
   of targets across all decks.

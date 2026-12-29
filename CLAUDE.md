@@ -21,8 +21,8 @@ python3 -m http.server 8000   # then open http://localhost:8000
 ## Architecture
 
 - **Landing page**: `index.html` (static shell with `data-i18n` attributes) loads `shared/i18n.js`, `quizzes.js` and `shared/landing.js`.
-  - `quizzes.js`: `window.QUIZZES = <strict JSON array>;`, one entry per quiz: `{id, path, title, subtitle, decks, questions}`. `path` must be `id + "/"`. The `decks` and `questions` counts are shown on the card and refreshed by `tools/merge_decks.py`.
-  - `shared/landing.js`: one IIFE that translates the shell and renders one `.panel.quiz` card per entry (title, subtitle, `landingDecks` count line, **Inizia** link to `path`). The "Altri quiz" row links to chgeo.giar.dev and eugeo.giar.dev.
+  - `quizzes.js`: `window.QUIZZES = <strict JSON array>;`, one entry per quiz: `{id, path, subject, title, subtitle, decks, questions}`. `path` must be `id + "/"`; `subject` is one of the ids in `SUBJECTS` (`storia`, `latino`, `geografia`, `scienze`, `economia`). The `decks` and `questions` counts are shown on the card and refreshed by `tools/merge_decks.py`.
+  - `shared/landing.js`: one IIFE that translates the shell and renders the quizzes grouped by school subject: a `.seg` row of subject buttons in `#subjects` (**Tutte** plus every subject that has a quiz) and, in `#quizzes`, one `section.subject` per subject with a heading and one `.panel.quiz` card per quiz (title without its "Storia: " prefix, subtitle, `landingDecks` count line, **Inizia** link to `path`). State `S = {subject}`, `render()` on every change; the chosen subject is kept in `localStorage` under `schoolquiz.subject`. `SUBJECTS` holds the subject ids in display order and must match `SUBJECTS` in `tools/check_questions.py` (a unittest compares them); subject names are the `subj…` keys. To add a subject, add its id to both lists, a `subj…` key and its line in `subjectName()`. `LINKS` lists the sibling sites shown under a subject (chgeo.giar.dev and eugeo.giar.dev under Geografia).
 
 - **`shared/i18n.js`**: `window.I18N = {langs, ui}`. `langs` is `[["it", "Italiano"]]`; `ui.it` holds every chrome string (buttons, progress, result sentences, landing labels) with `{0}`/`{1}` placeholders. After the `window.I18N = ` prefix the file is strict JSON (double quotes, no trailing commas), because `tools/test_i18n.py` parses it. Every key used must exist and every key defined must be used: the test scans `t('key'…)` calls in `shared/engine.js` and `shared/landing.js`, and `data-i18n` / `data-i18n-aria` attributes in `index.html` and `*/index.html`. Shell strings are therefore also spelled out as literal `t()` calls in each script's `shellText()`. `t(key, ...args)` looks the key up in the current language, falls back to Italian, then to the key itself, and replaces `{0}`, `{1}` with the arguments. Question text is data, not UI, and is not keyed.
 
@@ -85,7 +85,7 @@ All three run locally before every push (owner rule: fix failures locally, no CI
 1. Write the facts sheet `docs/content/<quiz-id>-facts.md`.
 2. Create `<quiz-id>/`, copy `index.html` from an existing quiz, and change only `<title>` and the meta description.
 3. Write the decks in `<quiz-id>/decks/<deck id>.json` and check each with `python3 tools/check_questions.py --deck <file>`.
-4. Write `<quiz-id>/questions.js` with `id`, `title`, `subtitle` and the decks (`id`, `label`, empty `questions`), add the registry line to `quizzes.js`, then run `python3 tools/merge_decks.py <quiz-id>`.
+4. Write `<quiz-id>/questions.js` with `id`, `title`, `subtitle` and the decks (`id`, `label`, empty `questions`), add the registry line to `quizzes.js` (with its `subject`), then run `python3 tools/merge_decks.py <quiz-id>`.
 5. Run the three checks above.
 
 ## Adding a language

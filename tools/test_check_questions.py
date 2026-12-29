@@ -374,7 +374,7 @@ class ValidateDiagramTest(unittest.TestCase):
 
 class RegistryTest(unittest.TestCase):
     def entry(self, qid="quiz-a"):
-        return {"id": qid, "path": qid + "/", "title": "T", "subtitle": "S",
+        return {"id": qid, "path": qid + "/", "subject": "storia", "title": "T", "subtitle": "S",
                 "decks": 1, "questions": 10}
 
     def test_valid_registry(self):
@@ -396,6 +396,23 @@ class RegistryTest(unittest.TestCase):
         joined = "\n".join(errors)
         self.assertIn("path", joined)
         self.assertIn("title", joined)
+
+    def test_registry_unknown_or_missing_subject(self):
+        bad = self.entry()
+        bad["subject"] = "magia"
+        missing = self.entry("quiz-b")
+        del missing["subject"]
+        errors = cq.validate_registry([bad, missing], {"quiz-a", "quiz-b"})
+        self.assertTrue(any("quiz-a" in e and "subject" in e for e in errors), errors)
+        self.assertTrue(any("quiz-b" in e and "subject" in e for e in errors), errors)
+
+    def test_subjects_match_landing_page(self):
+        import os, re
+        path = os.path.join(os.path.dirname(os.path.abspath(cq.__file__)), "..", "shared", "landing.js")
+        with open(path, encoding="utf-8") as fh:
+            found = re.search(r"const SUBJECTS = \[([^\]]*)\]", fh.read())
+        self.assertIsNotNone(found)
+        self.assertEqual(tuple(re.findall(r"'([^']+)'", found.group(1))), cq.SUBJECTS)
 
     def test_registry_duplicate_entry(self):
         errors = cq.validate_registry([self.entry(), self.entry()], {"quiz-a"})
@@ -449,20 +466,20 @@ class LoadAndMainTest(unittest.TestCase):
         broken["id"] = "fixture"
         broken["decks"][0]["questions"] = []
         self.write_quiz("tools/fixture", broken)  # skipped by the scan
-        self.write_registry([{"id": "quiz-a", "path": "quiz-a/", "title": "T", "subtitle": "S",
+        self.write_registry([{"id": "quiz-a", "path": "quiz-a/", "subject": "storia", "title": "T", "subtitle": "S",
                               "decks": 1, "questions": 10}])
         self.assertEqual(self.run_main([]), (0, ""))
 
     def test_main_scan_reports_registry_count_mismatch(self):
         self.write_quiz("quiz-a", valid_quiz())
-        self.write_registry([{"id": "quiz-a", "path": "quiz-a/", "title": "T", "subtitle": "S",
+        self.write_registry([{"id": "quiz-a", "path": "quiz-a/", "subject": "storia", "title": "T", "subtitle": "S",
                               "decks": 2, "questions": 9}])
         code, err = self.run_main([])
         self.assertEqual(code, 1)
         self.assertIn("'decks' is 2 but the quiz has 1", err)
         self.assertIn("'questions' is 9 but the quiz has 10", err)
         # missing counts are a mismatch too: the landing card shows them
-        self.write_registry([{"id": "quiz-a", "path": "quiz-a/", "title": "T", "subtitle": "S"}])
+        self.write_registry([{"id": "quiz-a", "path": "quiz-a/", "subject": "storia", "title": "T", "subtitle": "S"}])
         code, err = self.run_main([])
         self.assertEqual(code, 1)
         self.assertIn("'decks' is None", err)
@@ -485,7 +502,7 @@ class LoadAndMainTest(unittest.TestCase):
 
     def test_main_invalid_json(self):
         self.write("quiz-a/questions.js", "window.QUIZ = {\"id\": \"quiz-a\",};")
-        self.write_registry([{"id": "quiz-a", "path": "quiz-a/", "title": "T", "subtitle": "S"}])
+        self.write_registry([{"id": "quiz-a", "path": "quiz-a/", "subject": "storia", "title": "T", "subtitle": "S"}])
         code, err = self.run_main([])
         self.assertEqual(code, 1)
         self.assertIn("questions.js", err)
@@ -504,7 +521,7 @@ class LoadAndMainTest(unittest.TestCase):
                           "window.DIAGRAM = " + json.dumps(quiz, ensure_ascii=False, indent=1) + ";\n")
 
     def diagram_entry(self, decks=1, questions=5):
-        return {"id": "diag-a", "path": "diag-a/", "title": "T", "subtitle": "S",
+        return {"id": "diag-a", "path": "diag-a/", "subject": "scienze", "title": "T", "subtitle": "S",
                 "decks": decks, "questions": questions}
 
     def test_main_scan_diagram_ok(self):
@@ -512,7 +529,7 @@ class LoadAndMainTest(unittest.TestCase):
         self.write_diagram("diag-a", valid_diagram())
         self.write("diag-a/img/d.svg", "<svg/>")
         self.write("shared/diagram.js", "const DiagramCore = {};")  # the engine, skipped
-        self.write_registry([{"id": "quiz-a", "path": "quiz-a/", "title": "T", "subtitle": "S",
+        self.write_registry([{"id": "quiz-a", "path": "quiz-a/", "subject": "storia", "title": "T", "subtitle": "S",
                               "decks": 1, "questions": 10}, self.diagram_entry()])
         self.assertEqual(self.run_main([]), (0, ""))
 
